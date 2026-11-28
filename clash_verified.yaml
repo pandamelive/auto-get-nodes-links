@@ -3378,7 +3378,7 @@ proxies:
     server: 151.101.66.133
     port: 443
     cipher: SAVTEAM8
-    password: HS<
+    password: HS<
   - name: _ SS-TCP-NA ____ NA-104_25_254_4_2087
     type: ss
     server: 104.25.254.4
@@ -3402,13 +3402,13 @@ proxies:
     server: 151.101.194.133
     port: 443
     cipher: SAVTEAM8
-    password: HS<
+    password: HS<
   - name: _ SS-TCP-NA __ US-151_101_2_133_443
     type: ss
     server: 151.101.2.133
     port: 443
     cipher: SAVTEAM8
-    password: HS<
+    password: HS<
   - name: _ SS-TCP-NA ____ NA-162_159_128_233_8443
     type: ss
     server: 162.159.128.233
@@ -12004,7 +12004,7 @@ proxies:
   - name: _ https___t_me_ConfigsDuke VLESS-XX
     type: vless
     port: 443
-    uuid: "߮�>v�N���o��"
+    uuid: "߮�>v�N���o��"
     network: ws
     tls: true
     servername: fr-free.fastestrelay.com
