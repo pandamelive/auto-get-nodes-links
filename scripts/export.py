@@ -11,6 +11,9 @@ def yaml_scalar(v):
     if v is False: return "false"
     if isinstance(v,(int,float)): return str(v)
     s=str(v)
+    # 清洗 C0 控制字符：订阅里有 base64 解出的乱码密码含 0x00-0x1F，YAML 规范禁止，
+    # Go yaml.v3 / pyyaml strict 都会拒绝整文件 → subs-check 掉进 v2ray fallback 报 format invalid
+    s=''.join(ch for ch in s if ord(ch)>=0x20 and ord(ch)!=0x7f or ch=='\t')
     # 需要引号的场景
     if s=="" or s.strip()!=s or any(c in s for c in ":#[]{}&*!|>'\"%@`") or s.lower() in ("yes","no","on","off","null","true","false"):
         return '"'+s.replace("\\","\\\\").replace('"','\\"')+'"'
