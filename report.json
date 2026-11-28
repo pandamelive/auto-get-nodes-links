@@ -1,0 +1,18 @@
+{
+  "total_nodes": 53307,
+  "crossrepo": 14007,
+  "usable_with_uri": 12410,
+  "probe_breakdown": {
+    "L0_dead": 8250,
+    "L1_tcp": 3022,
+    "L2_tls": 1138
+  },
+  "tier_def": {
+    "L2_tls": "TCP+TLS 握手成功（部分证据，非完整代理往返）",
+    "L1_tcp": "仅 TCP 连通",
+    "L0_dead": "TCP 不通",
+    "untested": "非跨仓库佐证，未测"
+  },
+  "unified_note": "clash_unified.yaml 用结构化解析把 ss/vmess/vless/trojan/hy2/ssr 全部装进一个订阅；v2ray_*.txt 为原 uri base64。",
+  "caveat": "测活视角=GitHub Actions 境外 runner（非用户国内网络），仅 TCP/TLS 握手证据；完整可用性需客户端导入实测。sevcator 灌水源已从佐证排除。"
+}
