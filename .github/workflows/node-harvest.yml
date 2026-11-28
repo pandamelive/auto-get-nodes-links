@@ -1,0 +1,48 @@
+name: node-harvest (采集+测活+订阅)
+
+on:
+  schedule:
+    # UTC 02:17 / 08:17 / 14:17 / 20:17，避开整点高峰；国内 10:17/16:17/22:17/04:17
+    - cron: '17 2,8,14,20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: node-harvest
+  cancel-in-progress: false
+
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run pipeline
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DIRECT_FIRST: '1'
+        run: python scripts/main.py
+
+      - name: Guard outputs
+        run: |
+          test -s out/clash_unified.yaml || { echo "clash_unified.yaml missing/empty"; exit 1; }
+          test -s out/v2ray_all.txt || { echo "v2ray_all.txt missing/empty"; exit 1; }
+          echo "--- report ---"; cat out/report.json
+
+      - name: Publish to outputs branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: outputs
+          publish_dir: ./out
+          keep_files: false
+          commit_message: 'auto update subscriptions'

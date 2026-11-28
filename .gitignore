@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/nodes_*.json
+data/raw_subs.json
+out/
