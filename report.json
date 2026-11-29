@@ -1,11 +1,11 @@
 {
-  "total_nodes": 53310,
-  "crossrepo": 14462,
-  "usable_with_uri": 12545,
+  "total_nodes": 53131,
+  "crossrepo": 14198,
+  "usable_with_uri": 12449,
   "probe_breakdown": {
-    "L0_dead": 8331,
-    "L2_tls": 1146,
-    "L1_tcp": 3068
+    "L1_tcp": 3034,
+    "L2_tls": 1160,
+    "L0_dead": 8255
   },
   "tier_def": {
     "L2_tls": "TCP+TLS 握手成功（部分证据，非完整代理往返）",
