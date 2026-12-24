@@ -1088,21 +1088,6 @@ proxies:
       path: /path/191019072927
       headers:
         Host: www.83571945.xyz
-  - name: __KR-104_37_215_83-1467
-    type: vmess
-    server: 104.37.215.83
-    port: 30000
-    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-    aid: 64
-    alterId: 64
-    network: ws
-    cipher: auto
-    tls: true
-    skip-cert-verify: true
-    ws-opts:
-      path: /path/191019072927
-      headers:
-        Host: www.19289243.xyz
   - name: __LU-23_109_136_74-1468
     type: vmess
     server: 23.109.136.74
@@ -2490,22 +2475,6 @@ proxies:
     password: di15PV
     protocol: auth_aes128_md5
     obfs: tls1.2_ticket_auth
-  - name: yxbplm1laxr1yw44oc5jb206nzawmtphdxrox2fl
-    type: ssr
-    server: api.meituan88.com
-    port: 7001
-    cipher: chacha20-ietf
-    password: di15PV
-    protocol: auth_aes128_md5
-    obfs: plain
-  - name: yxbplm1laxr1yw44oc5jb206ndy3mzy6yxv0af9h
-    type: ssr
-    server: api.meituan88.com
-    port: 46736
-    cipher: chacha20-ietf
-    password: di15PV
-    protocol: auth_aes128_md5
-    obfs: tls1.2_ticket_auth
   - name: yxbplm1laxr1yw44oc5jb206nzaxntphdxrox2fl
     type: ssr
     server: api.meituan88.com
@@ -2514,14 +2483,6 @@ proxies:
     password: di15PV
     protocol: auth_aes128_md5
     obfs: plain
-  - name: yxbplm1laxr1yw44oc5jb206ndk5otc6yxv0af9h
-    type: ssr
-    server: api.meituan88.com
-    port: 49997
-    cipher: rc4-md5
-    password: di15PV
-    protocol: auth_aes128_md5
-    obfs: tls1.2_ticket_auth
   - name: yxbplm1laxr1yw44oc5jb206mjy3nzq6yxv0af9h
     type: ssr
     server: api.meituan88.com
@@ -3373,6 +3334,373 @@ proxies:
       path: /zh-cn
       headers:
         Host: www.microsoft.com
+  - name: __ United States-8641
+    type: vmess
+    server: elma.ns.cloudflare.com
+    port: 2087
+    uuid: 2a3263e2-891c-4446-b474-a8c63acb6e25
+    aid: 0
+    alterId: 0
+    network: grpc
+    cipher: auto
+    tls: true
+    servername: 1fdSNA119228928OpS2smTaB228aAsDDsd1ea11042381468.2-senator.info
+    grpc-opts:
+      grpc-service-name: ""
+  - name: __ _v2ray_configs_pool___United States
+    type: vmess
+    server: best-charm-pediatrician.glitch.me
+    port: 443
+    uuid: 1d5fb496-19fb-48fb-9880-a147326dee62
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    ws-opts:
+      path: /1d5fb496-19fb-48fb-9880-a147326dee62-vmess
+      headers:
+        Host: best-charm-pediatrician.glitch.me
+  - name: __ _v2ray_configs_pool___United States-2
+    type: vmess
+    server: bolder-metal-comma.glitch.me
+    port: 443
+    uuid: dac61bb8-461c-4a4a-b14b-5a5ff6991fee
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    ws-opts:
+      path: /dac61bb8-461c-4a4a-b14b-5a5ff6991fee-vmess
+      headers:
+        Host: bolder-metal-comma.glitch.me
+  - name: __ _v2ray_configs_pool___Canada
+    type: vmess
+    server: ParsVds.ir
+    port: 443
+    uuid: 62aa5f80-0328-4004-a375-7f5a59df4022
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    ws-opts:
+      path: /linkws
+      headers:
+        Host: hms19.best-tizi.top
+  - name: __ _v2ray_configs_pool___Canada-2
+    type: vmess
+    server: cdnjs.com
+    port: 443
+    uuid: 6b880b07-e952-4c0b-b4a3-6c9ac4cf9d3f
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    ws-opts:
+      path: /QvtvPdDXXIlSdZMqnuxG
+      headers:
+        Host: hdfy1c3.iraniancpi.uk
+  - name: __ _v2ray_configs_pool___Canada-3
+    type: vmess
+    server: 104.18.206.97
+    port: 443
+    uuid: a1655f51-1e20-4a92-8a11-b7ca30a7a353
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    ws-opts:
+      path: /afrhms07.xfixedfloat.cfd/linkws
+      headers:
+        Host: 7whrapid-river-a083.sisay70779.workers.dev
+  - name: __ github_com_freefq - 美国Fastly全球Anycast
+    type: vmess
+    server: gov.uk
+    port: 443
+    uuid: 77848824-93b7-4b89-ffd0-e91afff406ce
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    ws-opts:
+      path: /77848824
+      headers:
+        Host: zheshiscp.com
+  - name: __ 美国 CloudFlare节点
+    type: vmess
+    server: 3.clarity168.com
+    port: 443
+    uuid: 48f837fa-12d0-498d-b5f6-94f9979736a4
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    ws-opts:
+      path: /tk
+      headers:
+        Host: 3.clarity168.com
+  - name: __ 美国 CloudFlare节点-2
+    type: vmess
+    server: tradegdt.ai
+    port: 443
+    uuid: 39cec18f-a439-427c-9a4e-aeb6fcdf6f53
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    ws-opts:
+      path: /
+      headers:
+        Host: yelan.thelastronin.cloudns.org
+  - name: __ 美国 CloudFlare节点-3
+    type: vmess
+    server: www.baldengineer.com
+    port: 443
+    uuid: f584de15-2034-4170-a723-f48c2bae5e0f
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    ws-opts:
+      path: /
+      headers:
+        Host: yelan.thelastronin.cloudns.org
+  - name: _ VM-WS-TLS ____ NA-104_16_67_38_2087
+    type: vmess
+    server: 104.16.67.38
+    port: 2087
+    uuid: f584de15-2034-4170-a723-f48c2bae5e0f
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    servername: worker-bitter-math-2af8.waxoha3621.workers.dev
+    ws-opts:
+      path: /afrhms16v.bestxray.buzz/linkws
+      headers:
+        Host: worker-bitter-math-2af8.waxoha3621.workers.dev
+  - name: _ VM-WS-TLS ____ NA-104_16_60_8_2083
+    type: vmess
+    server: 104.16.60.8
+    port: 2083
+    uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    servername: worgold21yagranghadeyaakbarshokretbozorg.abza.workers.dev
+    ws-opts:
+      path: /linde06.indiavideo.sbs/linkws
+      headers:
+        Host: worgold21yagranghadeyaakbarshokretbozorg.abza.workers.dev
+  - name: _ VM-WS-TLS ____ NA-104_16_67_38_2096
+    type: vmess
+    server: 104.16.67.38
+    port: 2096
+    uuid: 1052f24e-7b09-45eb-b0c5-d858eb124192
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    servername: worker-flat-hat-00f2.ravapim426.workers.dev
+    ws-opts:
+      path: /glweidf.cfd/linkws
+      headers:
+        Host: worker-flat-hat-00f2.ravapim426.workers.dev
+  - name: _ SS-TCP-NA __ US-151_101_66_133_443
+    type: ss
+    server: 151.101.66.133
+    port: 443
+    cipher: SAVTEAM8
+    password: HS<
+  - name: _ SS-TCP-NA __ US-151_101_130_133_443
+    type: ss
+    server: 151.101.130.133
+    port: 443
+    cipher: SAVTEAM8
+    password: HS<
+  - name: _ SS-TCP-NA ____ NA-104_25_254_4_2087
+    type: ss
+    server: 104.25.254.4
+    port: 2087
+    cipher: auto
+    password: j�h
+  - name: _ SS-TCP-NA __ FR-62_210_88_22_443
+    type: ss
+    server: 62.210.88.22
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: p2lVw7jALqHDRNLwXDIAlm
+  - name: _ SS-TCP-NA __ FI-185_77_217_121_443
+    type: ss
+    server: 185.77.217.121
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: X7eoEBrARWsBUiVfchVEdH
+  - name: _ SS-TCP-NA __ US-151_101_194_133_443
+    type: ss
+    server: 151.101.194.133
+    port: 443
+    cipher: SAVTEAM8
+    password: HS<
+  - name: _ SS-TCP-NA __ US-151_101_2_133_443
+    type: ss
+    server: 151.101.2.133
+    port: 443
+    cipher: SAVTEAM8
+    password: HS<
+  - name: _ SS-TCP-NA ____ NA-162_159_128_233_8443
+    type: ss
+    server: 162.159.128.233
+    port: 8443
+    cipher: auto
+    password: j�h
+  - name: _RELAY-188_114_97_210-8138
+    type: vmess
+    server: 188.114.97.210
+    port: 443
+    uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    servername: linde06.indiavideo.sbs
+    ws-opts:
+      path: /linkws
+      headers:
+        Host: linde06.indiavideo.sbs
+  - name: _RELAY-188_114_99_205-8200
+    type: vmess
+    server: 188.114.99.205
+    port: 443
+    uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    servername: linde06.indiavideo.sbs
+    ws-opts:
+      path: /linkws
+      headers:
+        Host: linde06.indiavideo.sbs
+  - name: _RELAY-188_114_99_134-8069
+    type: vmess
+    server: 188.114.99.134
+    port: 443
+    uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    servername: linde06.indiavideo.sbs
+    ws-opts:
+      path: /linkws
+      headers:
+        Host: linde06.indiavideo.sbs
+  - name: _RELAY-188_114_97_6-8002
+    type: vmess
+    server: 188.114.97.6
+    port: 443
+    uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    servername: linde06.indiavideo.sbs
+    ws-opts:
+      path: /linkws
+      headers:
+        Host: linde06.indiavideo.sbs
+  - name: _RELAY-188_114_96_5-8278
+    type: vmess
+    server: 188.114.96.5
+    port: 443
+    uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    servername: linde06.indiavideo.sbs
+    ws-opts:
+      path: /linkws
+      headers:
+        Host: linde06.indiavideo.sbs
+  - name: _RELAY-188_114_99_183-8018
+    type: vmess
+    server: 188.114.99.183
+    port: 443
+    uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    servername: linde06.indiavideo.sbs
+    ws-opts:
+      path: /linkws
+      headers:
+        Host: linde06.indiavideo.sbs
+  - name: _RELAY-104_21_30_246-8166
+    type: vmess
+    server: loveyourshelf.net
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    aid: 1
+    alterId: 1
+    network: ws
+    cipher: auto
+    tls: true
+    servername: yela7e70egeuhdn.thelastronin.cloudns.org
+    ws-opts:
+      path: /linkvws/b.pelang.org
+      headers:
+        Host: yelan.thelastronin.cloudns.org
+  - name: 美国_1022005
+    type: vmess
+    server: or3.sfacg.uk
+    port: 2083
+    uuid: ac251237-576f-40c8-a543-554960c958b1
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    servername: cdn.sfacg.uk
+    ws-opts:
+      path: /or3
+      headers:
+        Host: or3.sfacg.uk
+  - name: 美国_1022006
+    type: vmess
+    server: guanwang.awsno.com
+    port: 443
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    servername: guanwang.awsno.com
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
   - name: __249836 _ __Telegram _ t_me_SOSkeyNET
     type: ss
     server: leviko-fr2477.shopingggg.ir
@@ -3456,6 +3784,12 @@ proxies:
     port: 52014
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     network: tcp
+  - name: _VPsave-2
+    type: vless
+    server: 23.154.136.150
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    network: tcp
   - name: تو کانال نتورلد نباشید قطع میشن_networld-6
     type: vless
     server: 31.77.118.16
@@ -3473,12 +3807,6 @@ proxies:
     server: 64.204.147.97
     port: 52014
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    network: tcp
-  - name: _VPsave-2
-    type: vless
-    server: 185.86.145.43
-    port: 7443
-    uuid: 7914b0c4-dbef-437c-8034-13f45ea204ea
     network: tcp
   - name: _VPsave-3
     type: vless
@@ -3504,13 +3832,19 @@ proxies:
     port: 443
     uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
     network: tcp
+  - name: تو کانال نتورلد نباشید قطع میشن_networld-7
+    type: vless
+    server: e3b2d8x.ch1.h1clayd.click
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    network: xhttp
   - name: _fastkanfig-3
     type: vless
     server: 170.62.194.102
     port: 443
     uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
     network: tcp
-  - name: تو کانال نتورلد نباشید قطع میشن_networld-7
+  - name: تو کانال نتورلد نباشید قطع میشن_networld-8
     type: vless
     server: 163.128.98.104
     port: 443
@@ -5129,6 +5463,17 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
+  - name: __248256 _ __Telegram _ t_me_SOSkeyNET
+    type: vmess
+    server: 149.7.16.30
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    aid: 0
+    alterId: 0
+    network: tcp
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
   - name: __245949 _ __Telegram _ t_me_SOSkeyNET
     type: vmess
     server: 158.173.142.208
@@ -6213,7 +6558,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: تو کانال نتورلد نباشید قطع میشن_networld-8
+  - name: تو کانال نتورلد نباشید قطع میشن_networld-9
     type: vmess
     server: 185.215.132.8
     port: 1270
@@ -6796,16 +7141,6 @@ proxies:
     port: 23576
     uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
     network: tcp
-  - name: ___FreakConfig__XX__XX
-    type: vmess
-    server: guanwang.awsno.com
-    port: 443
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    aid: 0
-    alterId: 0
-    network: tcp
-    cipher: auto
-    tls: true
   - name: ___configV2rayNG__XX__XX__GB__GB__GB__XX
     type: vmess
     server: node-uk.connectsuite.org
@@ -6816,358 +7151,6 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: __ United States-8641
-    type: vmess
-    server: elma.ns.cloudflare.com
-    port: 2087
-    uuid: 2a3263e2-891c-4446-b474-a8c63acb6e25
-    aid: 0
-    alterId: 0
-    network: grpc
-    cipher: auto
-    tls: true
-    servername: 1fdSNA119228928OpS2smTaB228aAsDDsd1ea11042381468.2-senator.info
-    grpc-opts:
-      grpc-service-name: ""
-  - name: __ _v2ray_configs_pool___United States
-    type: vmess
-    server: best-charm-pediatrician.glitch.me
-    port: 443
-    uuid: 1d5fb496-19fb-48fb-9880-a147326dee62
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    ws-opts:
-      path: /1d5fb496-19fb-48fb-9880-a147326dee62-vmess
-      headers:
-        Host: best-charm-pediatrician.glitch.me
-  - name: __ _v2ray_configs_pool___United States-2
-    type: vmess
-    server: bolder-metal-comma.glitch.me
-    port: 443
-    uuid: dac61bb8-461c-4a4a-b14b-5a5ff6991fee
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    ws-opts:
-      path: /dac61bb8-461c-4a4a-b14b-5a5ff6991fee-vmess
-      headers:
-        Host: bolder-metal-comma.glitch.me
-  - name: __ _v2ray_configs_pool___Canada
-    type: vmess
-    server: ParsVds.ir
-    port: 443
-    uuid: 62aa5f80-0328-4004-a375-7f5a59df4022
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    ws-opts:
-      path: /linkws
-      headers:
-        Host: hms19.best-tizi.top
-  - name: __ _v2ray_configs_pool___Canada-2
-    type: vmess
-    server: cdnjs.com
-    port: 443
-    uuid: 6b880b07-e952-4c0b-b4a3-6c9ac4cf9d3f
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    ws-opts:
-      path: /QvtvPdDXXIlSdZMqnuxG
-      headers:
-        Host: hdfy1c3.iraniancpi.uk
-  - name: __ _v2ray_configs_pool___Canada-3
-    type: vmess
-    server: 104.18.206.97
-    port: 443
-    uuid: a1655f51-1e20-4a92-8a11-b7ca30a7a353
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    ws-opts:
-      path: /afrhms07.xfixedfloat.cfd/linkws
-      headers:
-        Host: 7whrapid-river-a083.sisay70779.workers.dev
-  - name: __ github_com_freefq - 美国Fastly全球Anycast
-    type: vmess
-    server: gov.uk
-    port: 443
-    uuid: 77848824-93b7-4b89-ffd0-e91afff406ce
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    ws-opts:
-      path: /77848824
-      headers:
-        Host: zheshiscp.com
-  - name: __ 美国 CloudFlare节点
-    type: vmess
-    server: 3.clarity168.com
-    port: 443
-    uuid: 48f837fa-12d0-498d-b5f6-94f9979736a4
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    ws-opts:
-      path: /tk
-      headers:
-        Host: 3.clarity168.com
-  - name: __ 美国 CloudFlare节点-2
-    type: vmess
-    server: tradegdt.ai
-    port: 443
-    uuid: 39cec18f-a439-427c-9a4e-aeb6fcdf6f53
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    ws-opts:
-      path: /
-      headers:
-        Host: yelan.thelastronin.cloudns.org
-  - name: __ 美国 CloudFlare节点-3
-    type: vmess
-    server: www.baldengineer.com
-    port: 443
-    uuid: f584de15-2034-4170-a723-f48c2bae5e0f
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    ws-opts:
-      path: /
-      headers:
-        Host: yelan.thelastronin.cloudns.org
-  - name: _ VM-WS-TLS ____ NA-104_16_67_38_2087
-    type: vmess
-    server: 104.16.67.38
-    port: 2087
-    uuid: f584de15-2034-4170-a723-f48c2bae5e0f
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    servername: worker-bitter-math-2af8.waxoha3621.workers.dev
-    ws-opts:
-      path: /afrhms16v.bestxray.buzz/linkws
-      headers:
-        Host: worker-bitter-math-2af8.waxoha3621.workers.dev
-  - name: _ VM-WS-TLS ____ NA-104_16_60_8_2083
-    type: vmess
-    server: 104.16.60.8
-    port: 2083
-    uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    servername: worgold21yagranghadeyaakbarshokretbozorg.abza.workers.dev
-    ws-opts:
-      path: /linde06.indiavideo.sbs/linkws
-      headers:
-        Host: worgold21yagranghadeyaakbarshokretbozorg.abza.workers.dev
-  - name: _ VM-WS-TLS ____ NA-104_16_67_38_2096
-    type: vmess
-    server: 104.16.67.38
-    port: 2096
-    uuid: 1052f24e-7b09-45eb-b0c5-d858eb124192
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    servername: worker-flat-hat-00f2.ravapim426.workers.dev
-    ws-opts:
-      path: /glweidf.cfd/linkws
-      headers:
-        Host: worker-flat-hat-00f2.ravapim426.workers.dev
-  - name: _ SS-TCP-NA __ US-151_101_66_133_443
-    type: ss
-    server: 151.101.66.133
-    port: 443
-    cipher: SAVTEAM8
-    password: HS<
-  - name: _ SS-TCP-NA __ US-151_101_130_133_443
-    type: ss
-    server: 151.101.130.133
-    port: 443
-    cipher: SAVTEAM8
-    password: HS<
-  - name: _ SS-TCP-NA ____ NA-104_25_254_4_2087
-    type: ss
-    server: 104.25.254.4
-    port: 2087
-    cipher: auto
-    password: j�h
-  - name: _ SS-TCP-NA __ FR-62_210_88_22_443
-    type: ss
-    server: 62.210.88.22
-    port: 443
-    cipher: chacha20-ietf-poly1305
-    password: p2lVw7jALqHDRNLwXDIAlm
-  - name: _ SS-TCP-NA __ FI-185_77_217_121_443
-    type: ss
-    server: 185.77.217.121
-    port: 443
-    cipher: chacha20-ietf-poly1305
-    password: X7eoEBrARWsBUiVfchVEdH
-  - name: _ SS-TCP-NA __ US-151_101_194_133_443
-    type: ss
-    server: 151.101.194.133
-    port: 443
-    cipher: SAVTEAM8
-    password: HS<
-  - name: _ SS-TCP-NA __ US-151_101_2_133_443
-    type: ss
-    server: 151.101.2.133
-    port: 443
-    cipher: SAVTEAM8
-    password: HS<
-  - name: _ SS-TCP-NA ____ NA-162_159_128_233_8443
-    type: ss
-    server: 162.159.128.233
-    port: 8443
-    cipher: auto
-    password: j�h
-  - name: _RELAY-188_114_97_210-8138
-    type: vmess
-    server: 188.114.97.210
-    port: 443
-    uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    servername: linde06.indiavideo.sbs
-    ws-opts:
-      path: /linkws
-      headers:
-        Host: linde06.indiavideo.sbs
-  - name: _RELAY-188_114_99_205-8200
-    type: vmess
-    server: 188.114.99.205
-    port: 443
-    uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    servername: linde06.indiavideo.sbs
-    ws-opts:
-      path: /linkws
-      headers:
-        Host: linde06.indiavideo.sbs
-  - name: _RELAY-188_114_99_134-8069
-    type: vmess
-    server: 188.114.99.134
-    port: 443
-    uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    servername: linde06.indiavideo.sbs
-    ws-opts:
-      path: /linkws
-      headers:
-        Host: linde06.indiavideo.sbs
-  - name: _RELAY-188_114_97_6-8002
-    type: vmess
-    server: 188.114.97.6
-    port: 443
-    uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    servername: linde06.indiavideo.sbs
-    ws-opts:
-      path: /linkws
-      headers:
-        Host: linde06.indiavideo.sbs
-  - name: _RELAY-188_114_96_5-8278
-    type: vmess
-    server: 188.114.96.5
-    port: 443
-    uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    servername: linde06.indiavideo.sbs
-    ws-opts:
-      path: /linkws
-      headers:
-        Host: linde06.indiavideo.sbs
-  - name: _RELAY-188_114_99_183-8018
-    type: vmess
-    server: 188.114.99.183
-    port: 443
-    uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    servername: linde06.indiavideo.sbs
-    ws-opts:
-      path: /linkws
-      headers:
-        Host: linde06.indiavideo.sbs
-  - name: _RELAY-104_21_30_246-8166
-    type: vmess
-    server: loveyourshelf.net
-    port: 443
-    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-    aid: 1
-    alterId: 1
-    network: ws
-    cipher: auto
-    tls: true
-    servername: yela7e70egeuhdn.thelastronin.cloudns.org
-    ws-opts:
-      path: /linkvws/b.pelang.org
-      headers:
-        Host: yelan.thelastronin.cloudns.org
-  - name: 美国_1022005
-    type: vmess
-    server: or3.sfacg.uk
-    port: 2083
-    uuid: ac251237-576f-40c8-a543-554960c958b1
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    servername: cdn.sfacg.uk
-    ws-opts:
-      path: /or3
-      headers:
-        Host: or3.sfacg.uk
   - name: 美国3__ripaojiedian
     type: vless
     server: 172.235.32.253
@@ -7213,6 +7196,12 @@ proxies:
     password: CnVfXXvMzh
     sni: hys13.wba-pn.ru
     skip-cert-verify: true
+  - name: 4FreeIran-3988e9dee8
+    type: ss
+    server: 34.240.134.106
+    port: 443
+    cipher: 2022-blake3-chacha20-poly1305
+    password: qQ4kplaifPWkwN3F9zRDPbXzuT72YkTm0fasPR3uoUw=
   - name: 4Mohsen-618bbae1bd
     type: ss
     server: 16.171.44.134
@@ -8113,6 +8102,12 @@ proxies:
     port: 443
     uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
     network: tcp
+  - name: 4FreeIran-31aded0001
+    type: vless
+    server: 72.56.53.26
+    port: 443
+    uuid: 1b7f90cf-1fb9-4457-892a-a4c4eef01a9b
+    network: tcp
   - name: 4Jadi-add3b193d6
     type: vless
     server: 172.235.50.209
@@ -8139,11 +8134,11 @@ proxies:
     port: 443
     uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
     network: tcp
-  - name: 4Nika-a79468599d
+  - name: 4Nika-bf4ab25912
     type: vless
-    server: 194.58.71.127
-    port: 3746
-    uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
+    server: 82.148.230.249
+    port: 443
+    uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
     network: tcp
   - name: 4Kian-15fc98d48a
     type: vless
@@ -8153,12 +8148,6 @@ proxies:
     network: xhttp
     tls: true
     servername: cdn22.sharfvpn.top
-  - name: 4FreeIran-3a0f50f0d5
-    type: vless
-    server: 45.90.59.15
-    port: 443
-    uuid: 3950b45e-740d-4dca-ac95-505ec8534592
-    network: tcp
   - name: 4Nika-267c44b99b
     type: vless
     server: 172.235.51.71
@@ -8207,12 +8196,6 @@ proxies:
     port: 23576
     uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
     network: tcp
-  - name: 4Sarina-61c0673695
-    type: vless
-    server: 188.132.174.143
-    port: 443
-    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-    network: tcp
   - name: 4Mohsen-f9a51031af
     type: vless
     server: 139.162.91.137
@@ -8224,12 +8207,6 @@ proxies:
   - name: 4Kian-07006f3c5a
     type: vless
     server: 79.182.72.77
-    port: 443
-    uuid: 63752397-93b6-4508-960e-d02af372e220
-    network: tcp
-  - name: 4Nika-60af3c8130
-    type: vless
-    server: 79.182.72.98
     port: 443
     uuid: 63752397-93b6-4508-960e-d02af372e220
     network: tcp
@@ -8251,12 +8228,6 @@ proxies:
     port: 8443
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     network: tcp
-  - name: 4Mohsen-64ddebf7a7
-    type: vless
-    server: 172.99.189.49
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    network: tcp
   - name: 4Nika-63badbe571
     type: vless
     server: 173.232.182.142
@@ -8269,57 +8240,15 @@ proxies:
     port: 52014
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     network: tcp
-  - name: 4Jadi-775da945cb
-    type: vless
-    server: 188.191.111.27
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    network: tcp
-  - name: 4Sarina-041be1d01b
-    type: vless
-    server: 202.50.253.34
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    network: tcp
-  - name: 4Jadi-74343f639f
-    type: vless
-    server: 38.114.120.48
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    network: tcp
-  - name: 4Jadi-9e67d8edf9
-    type: vless
-    server: 57.129.76.107
-    port: 8443
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    network: tcp
   - name: 4Sarina-8178154ad0
     type: vless
     server: 82.110.60.7
     port: 52014
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     network: tcp
-  - name: 4Mohsen-c750dbcb69
-    type: vless
-    server: 87.82.206.7
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    network: tcp
   - name: 4Jadi-70c0857f64
     type: vless
     server: 95.173.217.120
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    network: tcp
-  - name: 4Nika-95308b1f95
-    type: vless
-    server: leviko-be1683.shopingggg.ir
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    network: tcp
-  - name: 4Nika-d0536c6197
-    type: vless
-    server: leviko-be5155.shopingggg.ir
     port: 52014
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     network: tcp
@@ -8359,13 +8288,7 @@ proxies:
       - h2
     grpc-opts:
       grpc-service-name: ""
-  - name: 4Sarina-f6f3507e05
-    type: vless
-    server: 94.141.162.76
-    port: 4443
-    uuid: 8182a5f5-f32c-47de-ac38-010e8681d7cb
-    network: tcp
-  - name: 4Sarina-2fe8b49e62
+  - name: 4FreeIran-dcabeeac8d
     type: vless
     server: 212.109.218.189
     port: 443
@@ -8444,7 +8367,7 @@ proxies:
     network: ws
     ws-opts:
       path: /ws
-  - name: 4Sarina-ce9c37ce64
+  - name: 4Kian-a46236241c
     type: vless
     server: 82.148.230.250
     port: 443
@@ -8460,30 +8383,24 @@ proxies:
     servername: downloads-6c.mvp-rk.site
     alpn:
       - http/1.1
-  - name: 4Nika-a09493b322
+  - name: 4Sarina-d3c80b06b2
     type: vless
-    server: 13.141.36.10
+    server: 5.34.177.164
     port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    network: xhttp
+    uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
+    network: tcp
   - name: 4Kian-6a35d85e24
     type: vless
     server: 195.206.235.74
     port: 443
     uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
     network: tcp
-  - name: 4Jadi-a5fc7cddb8
+  - name: 4Nika-6ebdb7a157
     type: vless
-    server: s4.ir-learn.com
+    server: 82.118.16.187
     port: 443
-    uuid: d5c55b67-3495-40f2-986e-7cf756e6addf
-    network: ws
-    tls: true
-    servername: s4.ir-learn.com
-    alpn:
-      - http/1.1
-    ws-opts:
-      path: /Cpanel/api/logs/key=65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef
+    uuid: dc2259c4-388e-4285-ba18-df619b6672b6
+    network: raw
   - name: 4Nika-6bf4ea3724
     type: vless
     server: 179.255.186.93
@@ -8510,17 +8427,11 @@ proxies:
     network: ws
     ws-opts:
       path: /ws
-  - name: 4Mohsen-1e9955c7bd
+  - name: 4Jadi-7e2c08ad08
     type: vless
-    server: 170.62.194.103
+    server: 23.175.24.62
     port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    network: tcp
-  - name: 4Jadi-285c0b310b
-    type: vless
-    server: 135.126.72.14
-    port: 443
-    uuid: f3fc37d0-262c-4545-bfb6-89905405ed14
+    uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
     network: tcp
   - name: 4Mohsen-41880293ac
     type: vless
@@ -8528,6 +8439,12 @@ proxies:
     port: 443
     uuid: f3fc37d0-262c-4545-bfb6-89905405ed14
     network: tcp
+  - name: 4Nika-20eb17711f
+    type: vless
+    server: 193.233.23.187
+    port: 4443
+    uuid: f3fc37d0-262c-4545-bfb6-89905405ed14
+    network: xhttp
   - name: 4Kian-f33e040a94
     type: vless
     server: r8.pythonmakemigreat.wiki
@@ -8895,7 +8812,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-ab8a3db467
+  - name: 4Kian-5f77a1a082
     type: vmess
     server: 139.64.164.118
     port: 1270
@@ -8928,7 +8845,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-f96bd6854c
+  - name: 4Jadi-7f4201a3b4
     type: vmess
     server: 139.64.165.116
     port: 1270
@@ -9065,7 +8982,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-340ff8a090
+  - name: 4Nika-1c54a3238d
     type: vmess
     server: 147.90.31.17
     port: 1270
@@ -9197,7 +9114,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-a8a136cfae
+  - name: 4Kian-f3cc0556a6
     type: vmess
     server: 140.150.199.34
     port: 1270
@@ -9244,7 +9161,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-fb9576a911
+  - name: 4Nika-5c61c5ad53
     type: vmess
     server: 141.164.37.134
     port: 1270
@@ -9391,7 +9308,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-97b29a6ce3
+  - name: 4Sarina-dcc448066e
     type: vmess
     server: 155.117.141.15
     port: 11371
@@ -9424,7 +9341,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-a45dd27bdd
+  - name: 4Mohsen-26a9ee9d85
     type: vmess
     server: 155.117.141.8
     port: 1270
@@ -9446,7 +9363,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-126aadfc23
+  - name: 4Jadi-0264c5d386
     type: vmess
     server: 155.117.215.17
     port: 1270
@@ -9523,7 +9440,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-19ce170dfb
+  - name: 4FreeIran-a702c062c2
     type: vmess
     server: 158.173.6.8
     port: 1270
@@ -9545,7 +9462,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-69232abd41
+  - name: 4Nika-8a60588776
     type: vmess
     server: 158.173.142.8
     port: 1270
@@ -9555,7 +9472,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4Sarina-38175a4c48
+    servername: xmfhlpy.com
+  - name: 4Mohsen-c1df387988
     type: vmess
     server: 158.173.18.8
     port: 1270
@@ -9643,7 +9561,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-65d6d9659c
+  - name: 4FreeIran-1e9f3dbcc9
     type: vmess
     server: 158.173.199.6
     port: 11371
@@ -9676,7 +9594,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-6989ba0024
+  - name: 4Jadi-cf40f62f87
     type: vmess
     server: 158.247.225.206
     port: 1270
@@ -9687,7 +9605,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-1a760d4e1f
+  - name: 4Nika-07e789c191
     type: vmess
     server: 158.247.233.85
     port: 11371
@@ -9736,7 +9654,7 @@ proxies:
     tls: true
     servername: xmfhlpy.com
     skip-cert-verify: true
-  - name: 4Sarina-e901c3269a
+  - name: 4Mohsen-37f49da763
     type: vmess
     server: 151.241.36.6
     port: 11371
@@ -9746,7 +9664,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4Kian-0598681651
+    servername: xmfhlpy.com
+  - name: 4Sarina-27db60e0eb
     type: vmess
     server: 151.241.36.8
     port: 1270
@@ -9757,7 +9676,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-5854b32679
+  - name: 4Mohsen-85d47e1d46
     type: vmess
     server: 151.241.36.15
     port: 11371
@@ -9768,7 +9687,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-64a722969a
+  - name: 4Mohsen-36b8453171
     type: vmess
     server: 151.242.20.6
     port: 11371
@@ -9779,7 +9698,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-66f8ee474b
+  - name: 4Kian-5a61270072
     type: vmess
     server: 151.242.20.8
     port: 1270
@@ -9790,7 +9709,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-b8f518c1e0
+  - name: 4Mohsen-3c9e63034b
     type: vmess
     server: 151.242.20.17
     port: 1270
@@ -9801,7 +9720,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-e335e208ed
+  - name: 4Kian-a3f0f64822
     type: vmess
     server: 151.242.20.24
     port: 11371
@@ -9812,7 +9731,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-efb99d6a52
+  - name: 4Jadi-fa54628da6
     type: vmess
     server: 151.242.20.35
     port: 1270
@@ -9823,7 +9742,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-8df85fdd2d
+  - name: 4Kian-26a6b812f8
     type: vmess
     server: 151.242.31.42
     port: 11371
@@ -9901,7 +9820,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-69dd1dfc5a
+  - name: 4Nika-ec1c5fef3a
     type: vmess
     server: 151.242.31.114
     port: 11371
@@ -9934,7 +9853,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-e8c51822ee
+  - name: 4Sarina-90b338f47a
     type: vmess
     server: 151.242.31.150
     port: 11371
@@ -9945,7 +9864,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-e35d8642c5
+  - name: 4Jadi-995508cffe
     type: vmess
     server: 151.242.31.159
     port: 11371
@@ -9956,7 +9875,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-58c1b45059
+  - name: 4Jadi-7e7459a709
     type: vmess
     server: 151.242.31.186
     port: 11371
@@ -9978,7 +9897,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-0c7d144283
+  - name: 4Mohsen-c1c5c90591
     type: vmess
     server: 151.242.31.197
     port: 1270
@@ -9989,7 +9908,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-842b04879d
+  - name: 4Kian-47de21dabc
     type: vmess
     server: 151.245.115.8
     port: 1270
@@ -10011,7 +9930,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-8d483746c4
+  - name: 4Kian-16d14c0cd2
     type: vmess
     server: 151.245.149.8
     port: 1270
@@ -10077,7 +9996,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-3195fd2721
+  - name: 4Jadi-620192c765
     type: vmess
     server: 151.247.78.51
     port: 11371
@@ -10088,7 +10007,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-acc56b5773
+  - name: 4Nika-99d82e5dff
     type: vmess
     server: 151.247.78.53
     port: 1270
@@ -10098,7 +10017,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4Nika-9bfa466364
+    servername: xmfhlpy.com
+  - name: 4Nika-5796e16dbd
     type: vmess
     server: 151.247.78.6
     port: 11371
@@ -10120,7 +10040,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-94bf0aafb1
+  - name: 4Nika-4f41a23173
     type: vmess
     server: 151.247.78.71
     port: 1270
@@ -10130,7 +10050,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4FreeIran-0b46a16439
+    servername: xmfhlpy.com
+  - name: 4Nika-0b6bf4770e
     type: vmess
     server: 151.247.78.78
     port: 11371
@@ -10152,7 +10073,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-4c2ef0aa3b
+  - name: 4Jadi-c663e3d3d7
     type: vmess
     server: 151.247.78.15
     port: 11371
@@ -10163,7 +10084,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-4a56fe0723
+  - name: 4FreeIran-6926cd189f
     type: vmess
     server: 151.247.78.17
     port: 1270
@@ -10173,7 +10094,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4FreeIran-434c12faf5
+    servername: xmfhlpy.com
+  - name: 4Jadi-5ae9b0832d
     type: vmess
     server: 151.247.78.24
     port: 11371
@@ -10228,7 +10150,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-f7f44fcbc5
+  - name: 4Mohsen-9d2d37e796
     type: vmess
     server: 151.247.88.6
     port: 11371
@@ -10239,7 +10161,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-3cbdb84482
+  - name: 4Mohsen-b82a385374
     type: vmess
     server: 151.247.88.60
     port: 11371
@@ -10249,7 +10171,18 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4Jadi-df8fa86337
+    servername: xmfhlpy.com
+  - name: 4Nika-fb064bbf5d
+    type: vmess
+    server: 151.247.88.71
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    aid: 0
+    alterId: 0
+    network: tcp
+    cipher: auto
+    tls: true
+  - name: 4FreeIran-e5ea3cdaef
     type: vmess
     server: 151.247.88.78
     port: 11371
@@ -10271,7 +10204,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-3024582bdb
+  - name: 4Sarina-af79670e11
     type: vmess
     server: 151.247.88.80
     port: 1270
@@ -10281,6 +10214,7 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
+    servername: xmfhlpy.com
   - name: 4Sarina-9e1e627098
     type: vmess
     server: 151.247.88.87
@@ -10314,7 +10248,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-9b48ef7b12
+  - name: 4Kian-4cbe8420b0
     type: vmess
     server: 151.247.88.35
     port: 1270
@@ -10324,6 +10258,7 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
+    servername: xmfhlpy.com
   - name: 4Kian-3d73297805
     type: vmess
     server: 152.233.20.225
@@ -10497,7 +10432,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-fb59fee06e
+  - name: 4FreeIran-f2329fe687
     type: vmess
     server: 169.197.140.212
     port: 1270
@@ -10507,6 +10442,7 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
+    servername: xmfhlpy.com
   - name: 4Jadi-7562b3a790
     type: vmess
     server: 169.197.140.227
@@ -10858,21 +10794,6 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-97c4a5df86
-    type: vmess
-    server: 162.4.136.79
-    port: 443
-    uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    servername: renderer-stream-2-62.mirra.now
-    ws-opts:
-      path: /api/v1/gpu-stream/socket
-      headers:
-        Host: renderer-stream-2-62.mirra.now
   - name: 4FreeIran-79ea47ea10
     type: vmess
     server: 163.8.44.17
@@ -10917,7 +10838,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-8a1604014b
+  - name: 4Sarina-ef5b4190e4
     type: vmess
     server: 176.116.33.15
     port: 11371
@@ -10950,7 +10871,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-f7a86d133f
+  - name: 4Sarina-04b70e3292
     type: vmess
     server: 176.126.194.17
     port: 1270
@@ -10972,7 +10893,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-282ff27ccb
+  - name: 4Nika-d6878e415e
     type: vmess
     server: 176.126.194.42
     port: 11371
@@ -10994,7 +10915,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-243acd92ae
+  - name: 4FreeIran-8815291ec9
     type: vmess
     server: 176.126.194.8
     port: 1270
@@ -11346,7 +11267,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-76842c84dd
+  - name: 4Nika-87feea6b2a
     type: vmess
     server: 178.83.209.114
     port: 11371
@@ -11356,6 +11277,7 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
+    servername: xmfhlpy.com
   - name: 4Mohsen-8a96d67394
     type: vmess
     server: 178.83.209.123
@@ -11367,7 +11289,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-a4837a7535
+  - name: 4Jadi-777805711f
     type: vmess
     server: 178.83.209.132
     port: 11371
@@ -11444,7 +11366,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-7fe56b06c4
+  - name: 4Kian-2e653d48f4
     type: vmess
     server: 178.83.96.6
     port: 11371
@@ -11454,7 +11376,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4Nika-7216f53df2
+    servername: xmfhlpy.com
+  - name: 4Mohsen-3589bc05de
     type: vmess
     server: 178.94.237.6
     port: 11371
@@ -11465,7 +11388,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-02e1fa3567
+  - name: 4Mohsen-30907b5978
     type: vmess
     server: 178.94.237.8
     port: 1270
@@ -11498,7 +11421,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-1d667d3c33
+  - name: 4Mohsen-d00fb365cc
     type: vmess
     server: 178.95.224.15
     port: 11371
@@ -11564,7 +11487,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-1add9ccc74
+  - name: 4Kian-ac50727059
     type: vmess
     server: 178.93.212.62
     port: 1270
@@ -11574,6 +11497,7 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
+    servername: xmfhlpy.com
   - name: 4Nika-01ca957526
     type: vmess
     server: 178.93.212.69
@@ -11630,7 +11554,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-9a345a3d3e
+  - name: 4Mohsen-cf8c8949c3
     type: vmess
     server: 178.93.212.89
     port: 1270
@@ -11753,7 +11677,7 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4Sarina-f8eb47ea4d
+  - name: 4Nika-8a3f3481a8
     type: vmess
     server: 178.93.212.143
     port: 1270
@@ -11763,7 +11687,6 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-    servername: xmfhlpy.com
   - name: 4Kian-fe828cbce7
     type: vmess
     server: 178.93.212.15
@@ -11854,7 +11777,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-736ffa1776
+  - name: 4FreeIran-ac59bfdcad
     type: vmess
     server: 178.93.212.179
     port: 1270
@@ -12012,7 +11935,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-b9138c587e
+  - name: 4Kian-66c9068292
     type: vmess
     server: 178.93.212.35
     port: 1270
@@ -12022,7 +11945,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4Jadi-cecf909765
+    servername: xmfhlpy.com
+  - name: 4FreeIran-f807fd6234
     type: vmess
     server: 178.93.91.17
     port: 1270
@@ -12033,7 +11957,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-b7e60e17e0
+  - name: 4Sarina-8536ea9a43
     type: vmess
     server: 178.93.91.8
     port: 1270
@@ -12044,7 +11968,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-f63a8426ed
+  - name: 4Kian-91323a1eea
     type: vmess
     server: 172.111.130.15
     port: 11371
@@ -12162,7 +12086,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-e36883b46e
+  - name: 4Jadi-13ae8de95d
     type: vmess
     server: 172.252.128.26
     port: 1270
@@ -12173,7 +12097,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-9d0104814d
+  - name: 4Nika-9c0ade0361
     type: vmess
     server: 172.252.128.35
     port: 1270
@@ -12217,7 +12141,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-12740285ff
+  - name: 4Mohsen-d936ac8d8d
     type: vmess
     server: 172.252.128.8
     port: 1270
@@ -12261,7 +12185,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-51564d8a9b
+  - name: 4Mohsen-b384d1f1c4
     type: vmess
     server: 173.249.164.33
     port: 11371
@@ -12439,7 +12363,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-955e3ae91f
+  - name: 4Sarina-2b2a95209c
     type: vmess
     server: 173.232.182.168
     port: 11371
@@ -12495,7 +12419,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-2db58e85df
+  - name: 4Jadi-d1aa752338
     type: vmess
     server: 173.232.182.170
     port: 1270
@@ -12506,7 +12430,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-3f2c1d0ccf
+  - name: 4Mohsen-84ce6693db
     type: vmess
     server: 173.232.182.24
     port: 11371
@@ -12517,7 +12441,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-8525b22262
+  - name: 4Sarina-9204a7bad6
     type: vmess
     server: 173.232.182.26
     port: 1270
@@ -12561,7 +12485,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-37b171d381
+  - name: 4Jadi-8506ab2925
     type: vmess
     server: 173.232.182.53
     port: 1270
@@ -12616,7 +12540,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-b0f7706952
+  - name: 4FreeIran-88a1fc3650
     type: vmess
     server: 173.232.182.71
     port: 1270
@@ -12627,7 +12551,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-7ee16e11df
+  - name: 4Jadi-d9f48269c2
     type: vmess
     server: 173.232.182.8
     port: 1270
@@ -12684,7 +12608,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-06c3e37df2
+  - name: 4FreeIran-370dbafa08
     type: vmess
     server: 173.232.186.33
     port: 11371
@@ -12739,7 +12663,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-7058d7a4d8
+  - name: 4Jadi-7bdb4d97e1
     type: vmess
     server: 185.155.103.208
     port: 1270
@@ -12761,7 +12685,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-2af9deebcd
+  - name: 4Nika-9dede2b3f8
     type: vmess
     server: 185.155.103.8
     port: 1270
@@ -12771,6 +12695,7 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
+    servername: xmfhlpy.com
   - name: 4Mohsen-b850b183de
     type: vmess
     server: 185.164.175.151
@@ -12782,7 +12707,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-381a43976a
+  - name: 4Jadi-2283f087e0
     type: vmess
     server: 185.164.175.153
     port: 1270
@@ -12804,7 +12729,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-1afeb51c0d
+  - name: 4FreeIran-73320f9c3f
     type: vmess
     server: 185.164.175.33
     port: 11371
@@ -12826,7 +12751,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-0323a640cc
+  - name: 4Sarina-d368bdb620
     type: vmess
     server: 185.164.175.6
     port: 11371
@@ -12836,7 +12761,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4Jadi-a86b2ad34d
+    servername: xmfhlpy.com
+  - name: 4Nika-72ea15c732
     type: vmess
     server: 185.164.175.62
     port: 1270
@@ -12858,7 +12784,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-2d7f53bfeb
+  - name: 4Nika-244ab1d70e
     type: vmess
     server: 185.164.175.89
     port: 1270
@@ -12869,7 +12795,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-cdb430a3df
+  - name: 4Sarina-c222f63e0f
     type: vmess
     server: 185.176.204.15
     port: 11371
@@ -12880,7 +12806,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-5d064d84ec
+  - name: 4Kian-5e6b7fa816
     type: vmess
     server: 185.176.204.6
     port: 11371
@@ -12935,7 +12861,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-4d7517da33
+  - name: 4Mohsen-735dbe15b8
     type: vmess
     server: 185.116.172.6
     port: 11371
@@ -12946,6 +12872,16 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
+  - name: 4Jadi-701cf0c771
+    type: vmess
+    server: 185.122.130.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    aid: 0
+    alterId: 0
+    network: tcp
+    cipher: auto
+    tls: true
   - name: 4Kian-3b82822aa9
     type: vmess
     server: 185.137.223.71
@@ -12993,7 +12929,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-bf38f3414c
+  - name: 4Mohsen-e4d15f4f2f
     type: vmess
     server: 185.204.92.17
     port: 1270
@@ -13070,19 +13006,9 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-1fd928a81a
+  - name: 4Jadi-afe52f4d11
     type: vmess
     server: 185.215.133.8
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    aid: 0
-    alterId: 0
-    network: tcp
-    cipher: auto
-    tls: true
-  - name: 4Kian-185858920d
-    type: vmess
-    server: 185.231.233.146
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     aid: 0
@@ -13173,7 +13099,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-046e3a174a
+  - name: 4Mohsen-1ed550bd5d
     type: vmess
     server: 188.191.111.16
     port: 11371
@@ -13184,7 +13110,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-f1fe99f910
+  - name: 4FreeIran-22e5f93a53
     type: vmess
     server: 188.191.111.6
     port: 11371
@@ -13195,7 +13121,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-2a64c3713b
+  - name: 4Nika-382b9d2dc4
     type: vmess
     server: 188.191.111.8
     port: 1270
@@ -13290,7 +13216,7 @@ proxies:
       path: /or3
       headers:
         Host: or3.sfacg.uk
-  - name: 4Nika-8f6c3d0744
+  - name: 4FreeIran-88da4c68d2
     type: vmess
     server: 188.208.51.6
     port: 11371
@@ -13323,7 +13249,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-422fde41dd
+  - name: 4FreeIran-ed9aedbc46
     type: vmess
     server: 188.208.51.17
     port: 1270
@@ -13333,6 +13259,7 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
+    servername: xmfhlpy.com
   - name: 4Nika-99fc264139
     type: vmess
     server: 188.221.171.17
@@ -13601,7 +13528,16 @@ proxies:
     alterId: 0
     network: tcp
     cipher: auto
-  - name: 4Sarina-23537f3c5c
+  - name: 4Mohsen-f9518999df
+    type: vmess
+    server: 206.1.103.212
+    port: 8080
+    uuid: 106760ec-33f3-47cc-8b50-0e6df48d6784
+    aid: 0
+    alterId: 0
+    network: tcp
+    cipher: auto
+  - name: 4FreeIran-873a4b865d
     type: vmess
     server: 207.210.103.6
     port: 11371
@@ -13634,7 +13570,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-fa88a12223
+  - name: 4Mohsen-531dc8bf09
     type: vmess
     server: 207.210.125.33
     port: 11371
@@ -13678,7 +13614,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-dccb737b79
+  - name: 4FreeIran-e1bd630077
     type: vmess
     server: 202.50.253.42
     port: 11371
@@ -13700,7 +13636,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-856362d9be
+  - name: 4Sarina-6de7d78cac
     type: vmess
     server: 202.50.253.6
     port: 11371
@@ -13710,7 +13646,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4Kian-01fa53f6c9
+    servername: xmfhlpy.com
+  - name: 4Mohsen-0240fdd33c
     type: vmess
     server: 202.50.253.96
     port: 11371
@@ -13755,7 +13692,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-cf359ab376
+  - name: 4FreeIran-0e53aeb029
     type: vmess
     server: 202.50.253.141
     port: 11371
@@ -13834,7 +13771,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-9ac6a1cc19
+  - name: 4Kian-a260ede896
     type: vmess
     server: 216.106.183.123
     port: 1270
@@ -13893,7 +13830,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-aebd3adf27
+  - name: 4Kian-491a4c0612
     type: vmess
     server: 216.122.186.35
     port: 1270
@@ -13970,7 +13907,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-f33c35d95f
+  - name: 4FreeIran-b867330aab
     type: vmess
     server: 216.122.186.62
     port: 1270
@@ -13981,7 +13918,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-f4103b33fd
+  - name: 4Kian-06bf09fe87
     type: vmess
     server: 216.122.186.8
     port: 1270
@@ -14025,7 +13962,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-157690c005
+  - name: 4FreeIran-a6bf8e5c47
     type: vmess
     server: 217.217.207.15
     port: 11371
@@ -14239,7 +14176,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-5f920badc5
+  - name: 4Nika-a64d1747d5
     type: vmess
     server: 31.57.98.6
     port: 11371
@@ -14249,6 +14186,7 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
+    servername: xmfhlpy.com
   - name: 4Jadi-14e791e70c
     type: vmess
     server: 31.59.70.17
@@ -14314,7 +14252,7 @@ proxies:
       path: /api/v1/gpu-stream/socket
       headers:
         Host: renderer-stream-2-129.mirra.now
-  - name: 4Kian-bbb6b78e0a
+  - name: 4FreeIran-349c13e20b
     type: vmess
     server: 38.107.226.42
     port: 11371
@@ -14358,6 +14296,16 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
+  - name: 4Sarina-92abe8ec5c
+    type: vmess
+    server: 38.109.228.43
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    aid: 0
+    alterId: 0
+    network: tcp
+    cipher: auto
+    tls: true
   - name: 4Kian-6ce4a9c69f
     type: vmess
     server: 38.109.228.102
@@ -14447,7 +14395,7 @@ proxies:
       path: /path/1698843555400
       headers:
         Host: www.83761815.xyz
-  - name: 4FreeIran-34fe694228
+  - name: 4Mohsen-361ab8d17d
     type: vmess
     server: 38.128.66.185
     port: 1270
@@ -14491,7 +14439,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-e9f9602905
+  - name: 4Mohsen-5bdc9afb8f
     type: vmess
     server: 38.128.66.242
     port: 1270
@@ -14587,7 +14535,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-30adb97cff
+  - name: 4Sarina-7ea1f054ed
     type: vmess
     server: 38.64.138.173
     port: 1270
@@ -14620,7 +14568,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-74d0fca189
+  - name: 4Jadi-a6f76bad5a
     type: vmess
     server: 38.64.138.196
     port: 1270
@@ -14631,7 +14579,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-76dad5cbe6
+  - name: 4Kian-4be91f88a7
     type: vmess
     server: 38.64.138.197
     port: 1270
@@ -14642,7 +14590,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-f2abeb7aa4
+  - name: 4Sarina-7a9946f2eb
     type: vmess
     server: 38.64.138.103
     port: 1270
@@ -14675,7 +14623,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-ef1e48829a
+  - name: 4Mohsen-5cd3b9d594
     type: vmess
     server: 38.64.138.119
     port: 1270
@@ -14963,7 +14911,7 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4Sarina-247a9c0c18
+  - name: 4Sarina-b55c580425
     type: vmess
     server: 38.91.101.238
     port: 1270
@@ -15029,7 +14977,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-9d1dd946af
+  - name: 4Jadi-e5b1d619b2
     type: vmess
     server: 40.27.216.24
     port: 11371
@@ -15062,7 +15010,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-714167027e
+  - name: 4Jadi-8c46a09ba7
     type: vmess
     server: 40.27.216.44
     port: 1270
@@ -15072,7 +15020,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4Sarina-44af869cfe
+    servername: xmfhlpy.com
+  - name: 4Nika-f69d809d6d
     type: vmess
     server: 40.27.216.42
     port: 11371
@@ -15161,7 +15110,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-ef3c3ff17e
+  - name: 4Mohsen-918f677faf
     type: vmess
     server: 45.43.192.17
     port: 1270
@@ -15249,7 +15198,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-2f0bda6c2a
+  - name: 4Jadi-8ddee33d15
     type: vmess
     server: 45.43.192.69
     port: 11371
@@ -15370,7 +15319,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-a5a3f650ff
+  - name: 4FreeIran-980c29e024
     type: vmess
     server: 45.43.206.159
     port: 11371
@@ -15380,6 +15329,7 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
+    servername: xmfhlpy.com
   - name: 4Mohsen-d28ddd8d14
     type: vmess
     server: 45.43.206.161
@@ -15490,7 +15440,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-b7af5fd2ce
+  - name: 4Sarina-e309abd255
     type: vmess
     server: 45.43.206.26
     port: 1270
@@ -15666,7 +15616,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-4396417f0a
+  - name: 4Mohsen-caad303b4f
     type: vmess
     server: 45.43.206.98
     port: 1270
@@ -15688,7 +15638,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-66ceccfe37
+  - name: 4FreeIran-1cd95a0af7
     type: vmess
     server: 45.86.48.6
     port: 11371
@@ -15903,7 +15853,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-ae29067e49
+  - name: 4Mohsen-d474273dee
     type: vmess
     server: 50.3.39.44
     port: 1270
@@ -15969,7 +15919,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-9cdd56c8c5
+  - name: 4Jadi-9287df3308
     type: vmess
     server: 50.3.39.15
     port: 11371
@@ -15991,7 +15941,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-41a220d485
+  - name: 4Jadi-c3d6f6a78e
     type: vmess
     server: 50.3.39.24
     port: 11371
@@ -16002,7 +15952,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-4b42f2de4d
+  - name: 4Mohsen-c9161147bf
     type: vmess
     server: 50.3.39.26
     port: 1270
@@ -16013,7 +15963,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-b0e9ebd561
+  - name: 4Nika-b9b57ff9e5
     type: vmess
     server: 50.3.39.33
     port: 11371
@@ -16120,7 +16070,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-262939898b
+  - name: 4Jadi-5a0b9e77ff
     type: vmess
     server: 62.93.166.180
     port: 11371
@@ -16172,7 +16122,7 @@ proxies:
       path: /api/v1/gpu-stream/socket
       headers:
         Host: renderer-stream-2-62.mirra.now
-  - name: 4Kian-af2f45e2e7
+  - name: 4Kian-ecd5b834d1
     type: vmess
     server: 64.204.147.44
     port: 1270
@@ -16183,7 +16133,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-22b78e5a56
+  - name: 4FreeIran-5612eff85f
     type: vmess
     server: 64.204.147.51
     port: 11371
@@ -16194,7 +16144,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-a59f0b6a83
+  - name: 4Mohsen-b0c1c3117d
     type: vmess
     server: 64.204.147.60
     port: 11371
@@ -16227,7 +16177,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-68f7b7eb37
+  - name: 4Kian-bee3896e21
     type: vmess
     server: 64.204.147.96
     port: 11371
@@ -16249,7 +16199,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-d77c52112b
+  - name: 4Mohsen-dd909663fa
     type: vmess
     server: 64.204.147.114
     port: 11371
@@ -16259,7 +16209,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4Kian-4b7768de72
+    servername: xmfhlpy.com
+  - name: 4Kian-d54b9b085e
     type: vmess
     server: 64.204.147.123
     port: 11371
@@ -16293,7 +16244,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-b15f72640f
+  - name: 4Mohsen-c08ea3d5f2
     type: vmess
     server: 64.204.147.143
     port: 1270
@@ -16303,7 +16254,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4Jadi-3d77a4c70d
+    servername: xmfhlpy.com
+  - name: 4Nika-db5359b109
     type: vmess
     server: 64.204.147.15
     port: 11371
@@ -16325,7 +16277,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-74fd1e31f4
+  - name: 4Mohsen-a9ff15675d
     type: vmess
     server: 64.204.147.17
     port: 1270
@@ -16358,7 +16310,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-77b44b3fea
+  - name: 4FreeIran-55b8a474ed
     type: vmess
     server: 64.204.147.188
     port: 1270
@@ -16369,7 +16321,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-89af02e05c
+  - name: 4Nika-18d99d7de8
     type: vmess
     server: 64.204.147.195
     port: 11371
@@ -16392,7 +16344,7 @@ proxies:
     tls: true
     servername: xmfhlpy.com
     skip-cert-verify: true
-  - name: 4Mohsen-f308180fad
+  - name: 4FreeIran-4a2fd6a039
     type: vmess
     server: 64.204.147.215
     port: 1270
@@ -16403,7 +16355,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-c006f34d1a
+  - name: 4Kian-33311c8c0f
     type: vmess
     server: 64.204.147.222
     port: 11371
@@ -16413,7 +16365,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4Kian-90a90a265b
+    servername: xmfhlpy.com
+  - name: 4Kian-9bb2bc5649
     type: vmess
     server: 64.204.147.224
     port: 1270
@@ -16423,6 +16376,7 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
+    servername: xmfhlpy.com
   - name: 4Mohsen-0fe69b793c
     type: vmess
     server: 64.204.147.240
@@ -16445,7 +16399,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-467b7b5626
+  - name: 4Mohsen-349ef2f303
     type: vmess
     server: 64.204.147.26
     port: 1270
@@ -16455,6 +16409,7 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
+    servername: xmfhlpy.com
   - name: 4Sarina-f2247a2871
     type: vmess
     server: 64.50.179.17
@@ -16540,7 +16495,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-59f00a9d98
+  - name: 4FreeIran-fe20a3e29a
     type: vmess
     server: 66.185.30.186
     port: 1270
@@ -16649,7 +16604,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-0fd871f095
+  - name: 4Kian-b288e8fa4b
     type: vmess
     server: 67.220.73.211
     port: 1270
@@ -16671,7 +16626,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-74380bf4d9
+  - name: 4Mohsen-df08815378
     type: vmess
     server: 67.220.95.127
     port: 1270
@@ -16715,7 +16670,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-0dc3ccaabd
+  - name: 4Sarina-ec980a0042
     type: vmess
     server: 67.220.95.43
     port: 1270
@@ -16957,7 +16912,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-61a3dae037
+  - name: 4Jadi-5072eda3cc
     type: vmess
     server: 68.67.199.24
     port: 11371
@@ -16990,7 +16945,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-cd6547b687
+  - name: 4Sarina-cfe91b4edd
     type: vmess
     server: 68.67.199.249
     port: 11371
@@ -17189,7 +17144,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-64d017880a
+  - name: 4Nika-00f840afcc
     type: vmess
     server: 68.67.199.62
     port: 1270
@@ -17266,7 +17221,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-f4c089bbe8
+  - name: 4FreeIran-e1c59b085d
     type: vmess
     server: 69.10.173.62
     port: 1270
@@ -17333,7 +17288,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-816484de7b
+  - name: 4Kian-d94c3eba66
     type: vmess
     server: 76.9.109.44
     port: 1270
@@ -17423,7 +17378,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-2664305645
+  - name: 4FreeIran-9f6221f48d
     type: vmess
     server: 78.105.114.8
     port: 1270
@@ -17433,6 +17388,7 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
+    servername: xmfhlpy.com
   - name: 4Mohsen-aefed257ce
     type: vmess
     server: 78.105.114.15
@@ -17466,7 +17422,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-5c9469dc0f
+  - name: 4Kian-1dcfe6aed3
     type: vmess
     server: 79.110.53.42
     port: 1270
@@ -17539,7 +17495,7 @@ proxies:
       path: /ws-vmess
       headers:
         Host: wjofhsqteueywxeq.v.3dns.vip
-  - name: 4Kian-fb2d3f6e05
+  - name: 4Kian-e49127368b
     type: vmess
     server: 80.174.120.6
     port: 11371
@@ -17572,7 +17528,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-d32a176442
+  - name: 4Mohsen-cb27fa41e7
     type: vmess
     server: 82.110.49.15
     port: 11371
@@ -17664,7 +17620,7 @@ proxies:
       path: /api/v1/gpu-stream/socket
       headers:
         Host: renderer-stream-2-62.mirra.now
-  - name: 4FreeIran-5a90fa98bc
+  - name: 4Jadi-0654e0a952
     type: vmess
     server: 82.152.192.43
     port: 11371
@@ -17697,7 +17653,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-b6fe9a1182
+  - name: 4Nika-f8bf01058d
     type: vmess
     server: 82.152.192.77
     port: 11371
@@ -17708,7 +17664,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-85425bde71
+  - name: 4FreeIran-669bdac272
     type: vmess
     server: 82.152.192.79
     port: 1270
@@ -17719,7 +17675,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-ea8fd9c1c5
+  - name: 4Kian-e3fcbe049b
     type: vmess
     server: 82.152.192.92
     port: 11371
@@ -17741,7 +17697,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-0538aad607
+  - name: 4Mohsen-12fc62dba3
     type: vmess
     server: 82.152.192.110
     port: 1270
@@ -17752,7 +17708,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-f46960e7ba
+  - name: 4FreeIran-12553662a8
     type: vmess
     server: 82.152.192.153
     port: 1270
@@ -17763,7 +17719,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-3b09dec986
+  - name: 4Nika-7b0d1dc15e
     type: vmess
     server: 82.152.192.161
     port: 1270
@@ -17774,7 +17730,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-682fd61e66
+  - name: 4Nika-62ddcdada7
     type: vmess
     server: 82.152.192.183
     port: 11371
@@ -17785,7 +17741,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-217cf7bb09
+  - name: 4FreeIran-11f9882a64
     type: vmess
     server: 82.152.192.191
     port: 11371
@@ -17796,7 +17752,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-a8b099ef0a
+  - name: 4Kian-fb3e06b483
     type: vmess
     server: 82.152.192.21
     port: 11371
@@ -17818,7 +17774,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-e33aa9e3e3
+  - name: 4Mohsen-8b57b22181
     type: vmess
     server: 82.152.192.225
     port: 1270
@@ -17829,7 +17785,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-db3e544f4d
+  - name: 4Nika-64379a4f9c
     type: vmess
     server: 82.152.192.233
     port: 1270
@@ -17840,7 +17796,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-4bb9bc0908
+  - name: 4FreeIran-403cba689e
     type: vmess
     server: 82.152.192.249
     port: 1270
@@ -17862,7 +17818,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-c554f8e621
+  - name: 4Jadi-4a4c5f1f81
     type: vmess
     server: 82.153.233.42
     port: 11371
@@ -17884,7 +17840,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-53bd769899
+  - name: 4Sarina-fa52066663
     type: vmess
     server: 82.153.233.6
     port: 11371
@@ -17894,7 +17850,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4Kian-13cad27a7b
+    servername: xmfhlpy.com
+  - name: 4Jadi-03f64713fd
     type: vmess
     server: 82.153.233.60
     port: 11371
@@ -17905,7 +17862,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-536fb85f40
+  - name: 4Jadi-7fb9a64dc9
     type: vmess
     server: 82.153.233.80
     port: 1270
@@ -17915,7 +17872,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4Nika-0a7c56695e
+    servername: xmfhlpy.com
+  - name: 4Kian-a976d56862
     type: vmess
     server: 82.153.233.15
     port: 11371
@@ -17937,7 +17895,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-91d2671538
+  - name: 4FreeIran-d01b5e6a45
     type: vmess
     server: 82.153.233.26
     port: 1270
@@ -17948,7 +17906,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-c31649d68f
+  - name: 4Mohsen-2c3b2b5141
     type: vmess
     server: 82.153.233.33
     port: 11371
@@ -17958,7 +17916,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4FreeIran-b734cc2644
+    servername: xmfhlpy.com
+  - name: 4Jadi-1314cf69e0
     type: vmess
     server: 82.153.233.35
     port: 1270
@@ -17968,7 +17927,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4FreeIran-f3dc0d4c4b
+    servername: xmfhlpy.com
+  - name: 4Jadi-5365aaf959
     type: vmess
     server: 82.153.62.142
     port: 11371
@@ -17979,7 +17939,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-3ca6ec2b53
+  - name: 4FreeIran-53fe66f8a0
     type: vmess
     server: 82.153.62.15
     port: 11371
@@ -17989,7 +17949,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4Nika-d833ec3576
+    servername: xmfhlpy.com
+  - name: 4Nika-e5ec53adc8
     type: vmess
     server: 82.153.62.151
     port: 11371
@@ -18000,7 +17961,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-daad74675c
+  - name: 4Kian-c2cdd0a26c
     type: vmess
     server: 82.153.62.153
     port: 1270
@@ -18011,7 +17972,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-2b0b69080c
+  - name: 4Mohsen-17c7190d0d
     type: vmess
     server: 82.153.62.162
     port: 1270
@@ -18021,7 +17982,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4Nika-137140b10e
+    servername: xmfhlpy.com
+  - name: 4Jadi-9df79163a2
     type: vmess
     server: 82.153.62.169
     port: 11371
@@ -18054,7 +18016,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-c976bab7f0
+  - name: 4Kian-e2ff2cdc9e
     type: vmess
     server: 82.153.62.189
     port: 1270
@@ -18065,7 +18027,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-025d60d6bc
+  - name: 4Mohsen-44cf5211ea
     type: vmess
     server: 82.153.62.107
     port: 1270
@@ -18087,7 +18049,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-69fb90b6a9
+  - name: 4Jadi-577721915a
     type: vmess
     server: 82.153.62.116
     port: 1270
@@ -18097,6 +18059,7 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
+    servername: xmfhlpy.com
   - name: 4Jadi-f99e302532
     type: vmess
     server: 82.153.62.135
@@ -18130,7 +18093,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-4d1852699c
+  - name: 4Mohsen-83d277f19e
     type: vmess
     server: 82.153.62.33
     port: 11371
@@ -18140,7 +18103,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4FreeIran-cdfeb400d1
+    servername: xmfhlpy.com
+  - name: 4Nika-14b6b4f3e7
     type: vmess
     server: 82.153.62.42
     port: 11371
@@ -18150,7 +18114,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4FreeIran-2e8e9fdce9
+    servername: xmfhlpy.com
+  - name: 4Mohsen-8551a333a8
     type: vmess
     server: 82.153.62.53
     port: 1270
@@ -18172,7 +18137,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-a5090c5194
+  - name: 4FreeIran-aea8d158a7
     type: vmess
     server: 82.153.62.60
     port: 11371
@@ -18183,7 +18148,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-47704a36d4
+  - name: 4Kian-2b14129ae0
     type: vmess
     server: 82.153.62.62
     port: 1270
@@ -18205,7 +18170,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-978faf6767
+  - name: 4Jadi-fa4c9793f7
     type: vmess
     server: 82.153.62.87
     port: 11371
@@ -18215,6 +18180,7 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
+    servername: xmfhlpy.com
   - name: 4Sarina-40abea9440
     type: vmess
     server: 82.153.62.89
@@ -18237,7 +18203,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-45c953c5bf
+  - name: 4FreeIran-4fcc05c09d
     type: vmess
     server: 82.153.62.96
     port: 11371
@@ -18247,7 +18213,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4Kian-b12c531ed2
+    servername: xmfhlpy.com
+  - name: 4FreeIran-f4c973a6c9
     type: vmess
     server: 82.22.99.15
     port: 11371
@@ -18258,7 +18225,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-3bfd7ef0da
+  - name: 4Mohsen-1047557336
     type: vmess
     server: 82.22.99.17
     port: 1270
@@ -18280,7 +18247,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-3ea5bbd4a8
+  - name: 4Kian-c70c5a6cce
     type: vmess
     server: 82.22.99.8
     port: 1270
@@ -18290,7 +18257,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4Kian-fd8e517afc
+    servername: xmfhlpy.com
+  - name: 4FreeIran-c3067aac97
     type: vmess
     server: 82.23.165.35
     port: 1270
@@ -18301,7 +18269,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-50bff8993d
+  - name: 4Jadi-a24b0e01ee
     type: vmess
     server: 82.23.165.51
     port: 11371
@@ -18311,7 +18279,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4Sarina-c62b7a8c1c
+    servername: xmfhlpy.com
+  - name: 4Mohsen-531f2b91c6
     type: vmess
     server: 82.23.165.69
     port: 11371
@@ -18322,7 +18291,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-e55e26d882
+  - name: 4Sarina-f3cccf9825
     type: vmess
     server: 82.23.165.71
     port: 1270
@@ -18344,7 +18313,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-520e1bc0d6
+  - name: 4FreeIran-2161300808
     type: vmess
     server: 82.47.13.15
     port: 11371
@@ -18377,7 +18346,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-2d2cf07e86
+  - name: 4Nika-dc3af0d7f7
     type: vmess
     server: 82.47.148.17
     port: 1270
@@ -18454,7 +18423,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-1fe045a5ef
+  - name: 4FreeIran-0cf48b04fa
     type: vmess
     server: 82.47.142.6
     port: 11371
@@ -18465,7 +18434,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-de21d9202a
+  - name: 4Sarina-ee3b947043
     type: vmess
     server: 82.47.179.17
     port: 1270
@@ -18475,7 +18444,8 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
-  - name: 4FreeIran-e3c5c0da94
+    servername: xmfhlpy.com
+  - name: 4Jadi-a8a8d44fa7
     type: vmess
     server: 82.47.179.24
     port: 11371
@@ -18497,7 +18467,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-948a5673c4
+  - name: 4Jadi-00ee221967
     type: vmess
     server: 84.75.165.17
     port: 1270
@@ -18507,6 +18477,7 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
+    servername: xmfhlpy.com
   - name: 4Nika-a0f70581e5
     type: vmess
     server: 84.75.165.6
@@ -18533,7 +18504,7 @@ proxies:
       path: /api/v1/gpu-stream/socket
       headers:
         Host: renderer-stream-2-62.mirra.now
-  - name: 4Kian-37273afe90
+  - name: 4FreeIran-5fced6e25d
     type: vmess
     server: 87.229.35.17
     port: 1270
@@ -18544,7 +18515,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-cb9e5b9370
+  - name: 4FreeIran-8d109b90c3
     type: vmess
     server: 87.229.48.6
     port: 11371
@@ -18577,7 +18548,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Sarina-a125f71c42
+  - name: 4Sarina-b16a02bc32
     type: vmess
     server: 87.82.206.6
     port: 11371
@@ -18610,7 +18581,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-f89c3e7a40
+  - name: 4Jadi-b4337fddbf
     type: vmess
     server: 87.82.61.24
     port: 11371
@@ -18654,7 +18625,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-f6ba2b0510
+  - name: 4FreeIran-d0532c5866
     type: vmess
     server: 87.82.61.78
     port: 11371
@@ -18664,6 +18635,7 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
+    servername: xmfhlpy.com
   - name: 4Jadi-1fd40381fd
     type: vmess
     server: 87.82.61.80
@@ -18697,7 +18669,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Mohsen-7a89d32d26
+  - name: 4FreeIran-d8ddfd245f
     type: vmess
     server: 87.83.1.6
     port: 11371
@@ -18729,7 +18701,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-4c92635ef8
+  - name: 4Nika-2ce0f6ab61
     type: vmess
     server: 87.83.1.24
     port: 11371
@@ -18740,7 +18712,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-6f3a4b5c7a
+  - name: 4Kian-be824efedf
     type: vmess
     server: 87.83.1.33
     port: 11371
@@ -18750,6 +18722,7 @@ proxies:
     network: tcp
     cipher: auto
     tls: true
+    servername: xmfhlpy.com
   - name: 4Mohsen-06ca22519e
     type: vmess
     server: 87.83.171.8
@@ -18761,7 +18734,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Jadi-2c75d7a149
+  - name: 4Kian-ea8c9a64fd
     type: vmess
     server: 87.83.235.15
     port: 11371
@@ -18827,7 +18800,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Nika-76105033a3
+  - name: 4Sarina-68acaefe13
     type: vmess
     server: 87.86.210.8
     port: 1270
@@ -18853,6 +18826,21 @@ proxies:
       path: /api/v1/gpu-stream/socket
       headers:
         Host: renderer-stream-2-62.mirra.now
+  - name: 4FreeIran-41da9fc8de
+    type: vmess
+    server: 89.150.35.155
+    port: 443
+    uuid: 5f72f180-b21b-4b7a-8484-240759012604
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    servername: apjhdggyx.com
+    ws-opts:
+      path: /5f72f180-b21b-4b7a-8484-240759096785
+      headers:
+        Host: apjhdggyx.com
   - name: 4FreeIran-cefe662c82
     type: vmess
     server: 89.222.112.196
@@ -18900,17 +18888,6 @@ proxies:
     servername: zhongya.glnyhlgc.com
     ws-opts:
       path: /7788/secret
-  - name: 4Nika-6201876757
-    type: vmess
-    server: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
-    port: 21583
-    uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
-    aid: 1
-    alterId: 1
-    network: tcp
-    cipher: auto
-    tls: true
-    servername: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
   - name: 4Sarina-89b5c824b6
     type: vmess
     server: 90.127.143.135
@@ -18925,7 +18902,7 @@ proxies:
       path: /api/v1/gpu-stream/socket
       headers:
         Host: renderer-stream-2-62.mirra.now
-  - name: 4Mohsen-2b27be69e7
+  - name: 4Mohsen-942ff5996c
     type: vmess
     server: 91.134.35.19
     port: 11371
@@ -19034,7 +19011,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-27366b88a9
+  - name: 4Mohsen-26cf5ac91d
     type: vmess
     server: 93.177.115.78
     port: 11371
@@ -19045,7 +19022,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-9055cdd42b
+  - name: 4FreeIran-d0b1137cf0
     type: vmess
     server: 93.177.115.96
     port: 11371
@@ -19107,7 +19084,7 @@ proxies:
     alterId: 0
     network: httpupgrade
     cipher: auto
-  - name: 4Nika-0efdadbf3f
+  - name: 4Jadi-9f8e868710
     type: vmess
     server: 95.134.118.6
     port: 11371
@@ -19118,7 +19095,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4FreeIran-0af0290c86
+  - name: 4Mohsen-923ee49d49
     type: vmess
     server: 95.134.118.8
     port: 1270
@@ -19129,7 +19106,7 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: 4Kian-2a78a1ec5f
+  - name: 4FreeIran-63e205b416
     type: vmess
     server: 95.155.131.42
     port: 11371
@@ -19319,7 +19296,7 @@ proxies:
       path: /ws-vmess
       headers:
         Host: AUSbEb7vTjqR13wy.v.3dns.vip
-  - name: 4FreeIran-79b17dfc15
+  - name: 4Nika-c531a3c9d1
     type: vmess
     server: Fast.jexmuk.ir
     port: 16176
@@ -19969,7 +19946,7 @@ proxies:
     cipher: auto
     tls: true
     servername: monfira.ir
-  - name: 4Nika-4e1f4d793e
+  - name: 4Sarina-8a247dbaa9
     type: vmess
     server: chicago-political-hawaii-enjoy.trycloudflare.com
     port: 443
@@ -20073,7 +20050,7 @@ proxies:
       path: /gw/4083472c-e157-47d0-b69e-7cda1c15d1be?ed=2560
       headers:
         Host: am45enad-production.up.railway.app
-  - name: 4Nika-9526d8934b
+  - name: 4Nika-140fc88d82
     type: vmess
     server: amyrax-panel-a4dwl.sevalla.app
     port: 443
@@ -20166,7 +20143,7 @@ proxies:
     tls: true
     ws-opts:
       path: /linkvws
-  - name: 4FreeIran-1fa9011816
+  - name: 4Mohsen-ba8fab3f50
     type: vmess
     server: bncdsferna-production.up.railway.app
     port: 443
@@ -20230,17 +20207,21 @@ proxies:
     servername: getnet.serversubasli.top
     ws-opts:
       path: /
-  - name: 4FreeIran-4087dc2e4f
+  - name: 4Nika-931f8f37fe
     type: vmess
-    server: gls7yp6-g01.jp03-j7-vm0.entry.fr0528.art
-    port: 21581
-    uuid: 1a9f857f-9a07-3a8c-a155-f9ab3c457343
-    aid: 1
-    alterId: 1
-    network: tcp
+    server: germanyhetz.onlinernet.ir
+    port: 443
+    uuid: 11edc5c6-bd3f-48f5-ae44-7b61758f323b
+    aid: 0
+    alterId: 0
+    network: ws
     cipher: auto
     tls: true
-    servername: gls7yp6-g01.jp03-j7-vm0.entry.fr0528.art
+    servername: germanyhetz.onlinernet.ir
+    ws-opts:
+      path: /
+      headers:
+        Host: germanyhetz.onlinernet.ir
   - name: 4Sarina-89e27b8c35
     type: vmess
     server: de5.taskflowhub.org
@@ -20278,7 +20259,7 @@ proxies:
       path: /api/X96i5l
       headers:
         Host: dertyghusweaqw-production.up.railway.app
-  - name: 4Jadi-b105fd9f38
+  - name: 4FreeIran-388663743c
     type: vmess
     server: dgfrtryesdgff-production.up.railway.app
     port: 443
@@ -20567,17 +20548,6 @@ proxies:
       path: /ws-vmess
       headers:
         Host: hgky2opr5Fr3nKjG.v.3dns.vip
-  - name: 4Jadi-b27a5a4b10
-    type: vmess
-    server: hhz4qxs-g04.jp03-j7-vm0.entry.fr0528.art
-    port: 21584
-    uuid: d687b024-a5cf-3433-8d06-1c99e2e28821
-    aid: 1
-    alterId: 1
-    network: tcp
-    cipher: auto
-    tls: true
-    servername: hhz4qxs-g04.jp03-j7-vm0.entry.fr0528.art
   - name: 4Sarina-a2a339e2e1
     type: vmess
     server: hk01.653ebeeb-5f60-4be5-958d-7bf4839cdccd.ef6616fd-5b06-482f-9d64-183745659cbf.byteprivatelink.com
@@ -20818,7 +20788,7 @@ proxies:
       path: /e6b39bae-ee37-4565-b8af-8bb35189013b-vmess
       headers:
         Host: raising-brunette-pointing-orbit.trycloudflare.com
-  - name: 4Kian-4c33d1a656
+  - name: 4Jadi-7a38ce2717
     type: vmess
     server: openfpseerw-production.up.railway.app
     port: 443
@@ -21679,7 +21649,7 @@ proxies:
       path: /cdn-vmess
       headers:
         Host: tun.taktaz.com.tr
-  - name: 4Mohsen-8f8797ef15
+  - name: 4FreeIran-1775d20aab
     type: vmess
     server: sabirex-production-7e9227d9.up.railway.app
     port: 443
@@ -21709,7 +21679,7 @@ proxies:
       path: /api/qtRt1u
       headers:
         Host: sciffreredswa-production.up.railway.app
-  - name: 4FreeIran-a25a1f5023
+  - name: 4Kian-ea8f3e2a9c
     type: vmess
     server: score-jpeg-tahoe-viewers.trycloudflare.com
     port: 443
@@ -21752,36 +21722,6 @@ proxies:
       path: "/ukurwuhytuyti4fuow4u05u04ur0[u0udifdhvoohfofhogfhoufhguoghufoisdfhiohihjeiejhoipdjoih"
       headers:
         Host: aaparatt.myach.ir
-  - name: 4Sarina-c69c92d83a
-    type: vmess
-    server: sg-transit-3.nebulacloud.win
-    port: 30330
-    uuid: dfa9f875-3805-49d9-8636-46b6899be24e
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    servername: sg-transit-3.nebulacloud.win
-    ws-opts:
-      path: /ca/getData
-      headers:
-        Host: sg-transit-3.nebulacloud.win
-  - name: 4Mohsen-f21a3a0940
-    type: vmess
-    server: sg-transit-3.nebulacloud.win
-    port: 31414
-    uuid: dfa9f875-3805-49d9-8636-46b6899be24e
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    skip-cert-verify: true
-    ws-opts:
-      path: /getData/us
-      headers:
-        Host: sg-transit-3.nebulacloud.win
   - name: 4FreeIran-0b1c472865
     type: vmess
     server: sg-vm.5577472.xyz
@@ -22076,7 +22016,7 @@ proxies:
       path: /vmess
       headers:
         Host: proxy.bingtao.xyz
-  - name: 4Jadi-713134b32d
+  - name: 4Kian-1a5c08e8c5
     type: vmess
     server: puohertestc-production.up.railway.app
     port: 443
@@ -22190,6 +22130,17 @@ proxies:
       path: /api/v1/gpu-stream/socket
       headers:
         Host: renderer-stream-2-129.mirra.now
+  - name: 4Nika-9dff8d2dd2
+    type: vmess
+    server: s3.megaping.casa
+    port: 2082
+    uuid: 13188d38-4aa1-4071-86b9-a246193e5d69
+    aid: 0
+    alterId: 0
+    network: tcp
+    cipher: auto
+    tls: true
+    servername: s3.megaping.casa
   - name: 4Sarina-27fd27d047
     type: vmess
     server: wo6ah0f-g06.jp06-jz-vm0.entry.fr0528.art
@@ -22704,6 +22655,21 @@ proxies:
       path: /efrsdioy98wert
       headers:
         Host: server1.9966338.xyz
+  - name: 4FreeIran-4cf6526a6a
+    type: vmess
+    server: v2ray1.dozapp.xyz
+    port: 8443
+    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    servername: v2ray1.dozapp.xyz
+    ws-opts:
+      path: /lMnsZUN4/
+      headers:
+        Host: v2ray1.dozapp.xyz
   - name: 4Jadi-62941ac1f1
     type: vmess
     server: v30.hdacd.com
@@ -22895,44 +22861,30 @@ proxies:
       path: /linkws
       headers:
         Host: jahfkjha.cfd
-  - name: hysteria2-2103550757
-    type: hysteria2
-    server: 66.90.116.144
-    port: 443
-    password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-    sni: app.streamru30.net
-  - name: __ 966
-    type: trojan
-    server: logical-kodiak.otter826.click
-    port: 443
-    password: UX82473651
-  - name: Beshkan
-    type: vmess
-    server: cooing-luxuriant-blue.glitch.me
-    port: 443
-    uuid: 80e7dd59-b1fc-45a0-98be-1478a9af89f2
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    ws-opts:
-      path: /api
-      headers:
-        Host: cooing-luxuriant-blue.glitch.me
-  - name: _7274__FR__0__TROJAN__None__ext_raw_gith
-    type: trojan
-    server: 51.38.99.96
-    port: 443
-    password: b8808043-6566-4923-9195-e66bfb553d57
-    tls: true
-    servername: ba24.ir
   - name: __ 美国-B46B5253
     type: hysteria2
     server: 185.106.96.231
     port: 443
     password: 10550754-cf62-3d3b-ba6a-50be27a275d7
     sni: s559.ccgfw.top
+  - name: hysteria2-2193994421
+    type: hysteria2
+    server: cli3495.de2-vk6.wcloud.su
+    port: 443
+    password: 78a6a052-b09d-4004-b6f0-0afcf6dba8cd
+    sni: cli3495.de2-vk6.wcloud.su
+  - name: hysteria2-2209555992
+    type: hysteria2
+    server: 129.153.220.80
+    port: 443
+    password: a1af96a453698e684a4837a5112cb1b2
+    skip-cert-verify: true
+  - name: hysteria2-2103550757
+    type: hysteria2
+    server: 66.90.116.144
+    port: 443
+    password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+    sni: app.streamru30.net
   - name: hysteria2-1853502744
     type: hysteria2
     server: 185.156.44.99
@@ -22940,32 +22892,27 @@ proxies:
     password: "gf1:gfhysteria2024"
     sni: 185.156.44.99
     skip-cert-verify: true
-  - name: 5_129_235_85
+  - name: 𔒰_ ＳＥＧＡＲＯ
     type: hysteria2
     server: 5.129.235.85
     port: 443
     password: "gf1:gfhysteria2024"
     sni: vk.com
     skip-cert-verify: true
-  - name: __ 1502
-    type: ss
-    server: 136.244.100.113
+  - name: 𔒰_ ＳＥＧＡＲＯ-2
+    type: hysteria2
+    server: 8.209.247.109
     port: 443
-    cipher: chacha20-ietf-poly1305
-    password: yODLXVLz2FWNTFeSSng3Fm
-  - name: 1360
-    type: ss
-    server: 47.254.200.156
-    port: 443
-    cipher: aes-256-cfb
-    password: amazonskr05
-  - name: __ _ Германия trojan _ Youtube _
+    password: usqmqUKJFIlCmvkCNSY64L3k
+    sni: bing.com
+    skip-cert-verify: true
+  - name: 台湾1__ripaojiedian
     type: trojan
-    server: sclass-c2.catcat321.com
-    port: 20003
-    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+    server: zhilegelian444.bpca2026.top
+    port: 443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
     tls: true
-    servername: hk.catxstar.com
+    servername: zhilegelian444.bpca2026.top
   - name: 日本5__ripaojiedian
     type: vless
     server: 139.162.91.209
@@ -22982,6 +22929,18 @@ proxies:
     network: ws
     ws-opts:
       path: /ws
+  - name: _5686__US__0__VLESS__None__ext_raw_githu
+    type: vless
+    server: 173.232.182.133
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    network: tcp
+  - name: _5698__US__0__VLESS__None__ext_raw_githu
+    type: vless
+    server: 173.232.182.43
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    network: tcp
   - name: 日本4__ripaojiedian
     type: vless
     server: 172.105.197.24
@@ -22990,42 +22949,55 @@ proxies:
     network: ws
     ws-opts:
       path: /ws
-  - name: __ 德国 2179
-    type: vmess
-    server: 95.177.109.35
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    aid: 0
-    alterId: 0
-    network: tcp
-    cipher: auto
+  - name: v2go _ __ DE _ VLESS _ 892
+    type: vless
+    server: s4.ir-learn.com
+    port: 443
+    uuid: d5c55b67-3495-40f2-986e-7cf756e6addf
+    network: ws
     tls: true
-    servername: xmfhlpy.com
-  - name: __ 德国 2220
-    type: vmess
-    server: 79.127.141.99
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    aid: 0
-    alterId: 0
-    network: tcp
-    cipher: auto
-    tls: true
-    servername: xmfhlpy.com
-  - name: __ t_me_rghoddoosi رسول قدوسی - 13
-    type: vmess
-    server: 178.93.91.6
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    aid: 0
-    alterId: 0
-    network: tcp
-    cipher: auto
-    tls: true
+    servername: s4.ir-learn.com
+    alpn:
+      - http/1.1
+    ws-opts:
+      path: /Cpanel/api/logs/key=65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef
   - name: __FR_44_513KB_s_B007-260618 _2eb53f88dfa
     type: vmess
     server: 167.17.64.87
     port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    aid: 0
+    alterId: 0
+    network: tcp
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: __FR_34_517KB_s_B007-260618 _36d6c16d33f
+    type: vmess
+    server: 167.17.64.32
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    aid: 0
+    alterId: 0
+    network: tcp
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: __ AetrisVPN
+    type: vmess
+    server: 169.197.141.219
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    aid: 0
+    alterId: 0
+    network: tcp
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: __ AetrisVPN-2
+    type: vmess
+    server: 173.232.201.60
+    port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     aid: 0
     alterId: 0
@@ -23055,47 +23027,6 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: __ Нидерланды _ _KP_
-    type: vmess
-    server: 95.155.131.62
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    aid: 0
-    alterId: 0
-    network: tcp
-    cipher: auto
-    tls: true
-    servername: xmfhlpy.com
-  - name: __ t_me_rghoddoosi رسول قدوسی - 13-2
-    type: vmess
-    server: 216.106.182.134
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    aid: 0
-    alterId: 0
-    network: tcp
-    cipher: auto
-    tls: true
-  - name: __ t_me_rghoddoosi رسول قدوسی - 13-3
-    type: vmess
-    server: 31.56.102.24
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    aid: 0
-    alterId: 0
-    network: tcp
-    cipher: auto
-    tls: true
-  - name: __ t_me_rghoddoosi رسول قدوسی - 13-4
-    type: vmess
-    server: 31.56.102.33
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    aid: 0
-    alterId: 0
-    network: tcp
-    cipher: auto
-    tls: true
   - name: __US_1453_1_1MB_s_M003-260806 _b571517b1
     type: vmess
     server: 38.107.226.205
@@ -23131,9 +23062,31 @@ proxies:
     servername: chuncheon01.zgjok.com
     ws-opts:
       path: /
-  - name: vmess-2213536757
+  - name: vmess-2176777823
     type: vmess
-    server: 173.232.201.60
+    server: 95.177.109.35
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    aid: 0
+    alterId: 0
+    network: tcp
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: vmess-2177887511
+    type: vmess
+    server: 79.127.141.99
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    aid: 0
+    alterId: 0
+    network: tcp
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: vmess-2178648927
+    type: vmess
+    server: 31.56.102.33
     port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     aid: 0
@@ -23142,9 +23095,20 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: vmess-2215691889
+  - name: vmess-2178649126
     type: vmess
-    server: 45.86.48.8
+    server: 178.93.91.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    aid: 0
+    alterId: 0
+    network: tcp
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: vmess-2178649299
+    type: vmess
+    server: 216.106.182.134
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     aid: 0
@@ -23153,9 +23117,20 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: vmess-2215691916
+  - name: vmess-2178649235
     type: vmess
-    server: 162.19.28.118
+    server: 31.56.102.24
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    aid: 0
+    alterId: 0
+    network: tcp
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+  - name: vmess-2181958699
+    type: vmess
+    server: 95.155.131.62
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     aid: 0
@@ -23164,17 +23139,72 @@ proxies:
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: vmess-2215691922
+  - name: __ https___t_me_ConfigsDuke VLESS-DE
+    type: vless
+    server: 170.62.194.103
+    port: 443
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    network: tcp
+  - name: Beshkan
     type: vmess
-    server: 169.197.141.219
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    server: cooing-luxuriant-blue.glitch.me
+    port: 443
+    uuid: 80e7dd59-b1fc-45a0-98be-1478a9af89f2
     aid: 0
     alterId: 0
-    network: tcp
+    network: ws
     cipher: auto
     tls: true
-    servername: xmfhlpy.com
+    ws-opts:
+      path: /api
+      headers:
+        Host: cooing-luxuriant-blue.glitch.me
+  - name: _7274__FR__0__TROJAN__None__ext_raw_gith
+    type: trojan
+    server: 51.38.99.96
+    port: 443
+    password: b8808043-6566-4923-9195-e66bfb553d57
+    tls: true
+    servername: ba24.ir
+  - name: 398_未知国家-4_60MB
+    type: vmess
+    server: quranweb3.xyz
+    port: 443
+    uuid: 8bbd91fe-a30b-4e29-bfc7-c28a44c0cb8f
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    ws-opts:
+      path: /
+  - name: mfuu-__ 美国 CloudFlare节点-worker-mtn
+    type: vmess
+    server: mtn.ircf.space
+    port: 443
+    uuid: 698115e4-1494-4f4a-85a9-76cd011d3ac6
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    servername: vfarid.turningpage1.workers.dev
+    ws-opts:
+      path: /us1.sanfencdn1.com/zh-cn
+      headers:
+        Host: vfarid.turningpage1.workers.dev
+  - name: 203_荷兰-3_85MB
+    type: vmess
+    server: mkh.ircf.space
+    port: 2096
+    uuid: 6cf2745b-f46e-4820-8b1d-00082b2544b0
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    ws-opts:
+      path: /
   - name: __ Relay___US-__US_1244
     type: vmess
     server: 14.72img.xyz
@@ -23315,45 +23345,6 @@ proxies:
       path: /
       headers:
         Host: 10.72img.xyz
-  - name: 413_未知国家-4_60MB
-    type: vmess
-    server: quranweb3.xyz
-    port: 443
-    uuid: 8bbd91fe-a30b-4e29-bfc7-c28a44c0cb8f
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    ws-opts:
-      path: /
-  - name: mfuu-__ 美国 CloudFlare节点-worker-mtn
-    type: vmess
-    server: mtn.ircf.space
-    port: 443
-    uuid: 698115e4-1494-4f4a-85a9-76cd011d3ac6
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    servername: vfarid.turningpage1.workers.dev
-    ws-opts:
-      path: /us1.sanfencdn1.com/zh-cn
-      headers:
-        Host: vfarid.turningpage1.workers.dev
-  - name: 203_荷兰-3_85MB
-    type: vmess
-    server: mkh.ircf.space
-    port: 2096
-    uuid: 6cf2745b-f46e-4820-8b1d-00082b2544b0
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    ws-opts:
-      path: /
   - name: " By EbraSha"
     type: trojan
     server: 43.170.8.95
@@ -23364,14 +23355,6 @@ proxies:
     network: ws
     ws-opts:
       path: /
-  - name: _ https___t_me_ConfigsDuke VLESS-XX
-    type: vless
-    server: 717252g.nl8.h1clayd.click
-    port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    network: grpc
-    grpc-opts:
-      grpc-service-name: ""
   - name: _19913__US__0__VLESS__None__ext_raw_gith
     type: vless
     server: python-graysongon.wasmer.app
@@ -23405,16 +23388,16 @@ proxies:
     servername: vangoghhh.info
     ws-opts:
       path: /rdfgtws
-  - name: _31934__US__0__VLESS__None__ext_raw_gith
-    type: vless
+  - name: _7146__US__0__TROJAN__None__ext_raw_gith
+    type: trojan
     server: blog.webex.com
     port: 443
-    uuid: bc6e7cf0-9526-4fea-b2e3-5bcf992c565e
-    network: ws
+    password: afbcd89a-5a90-4a44-a42a-be08f444aa3f
     tls: true
-    servername: blog.webex.com.yxls.eu.cc
+    servername: unnes.ac.id.yxls.eu.cc
+    network: ws
     ws-opts:
-      path: /my-kc
+      path: /br-orcl
   - name: " By EbraSha-4"
     type: trojan
     server: 154.9.239.44
@@ -23970,6 +23953,33 @@ proxies:
     port: 443
     cipher: none
     password: 79960b0b-7d31-4263-8915-6511b0e137a8
+  - name: __-巴西圣保罗-188_114_96_3
+    type: vmess
+    server: 188.114.96.3
+    port: 2096
+    uuid: 321047f1-7292-46d8-9e3d-48b0a1da4fbc
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    ws-opts:
+      path: /
+  - name: __ https___t_me_ConfigsDuke VLESS-US
+    type: vless
+    server: 173.232.182.115
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    network: tcp
+  - name: " By EbraSha-26"
+    type: vless
+    server: mybb.com
+    port: 443
+    uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
+    network: ws
+    tls: true
+    servername: rAyAn-007.nAsTaRaN.DpDnS.OrG
+    ws-opts:
+      path: /?ed=2560
   - name: _9198__US__0__TROJAN__None__ext_raw_gith
     type: trojan
     server: 8.6.112.0
@@ -24014,16 +24024,6 @@ proxies:
       - http/1.1
     ws-opts:
       path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=?ed=2560
-  - name: " By EbraSha-26"
-    type: vless
-    server: mybb.com
-    port: 443
-    uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
-    network: ws
-    tls: true
-    servername: rAyAn-007.nAsTaRaN.DpDnS.OrG
-    ws-opts:
-      path: /?ed=2560
   - name: _7660__US__0__TROJAN__None__ext_raw_gith
     type: trojan
     server: icook.hk
@@ -24141,23 +24141,6 @@ proxies:
     network: ws
     ws-opts:
       path: /?ed=2560
-  - name: __-巴西圣保罗-188_114_96_3
-    type: vmess
-    server: 188.114.96.3
-    port: 2096
-    uuid: 321047f1-7292-46d8-9e3d-48b0a1da4fbc
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    ws-opts:
-      path: /
-  - name: __ https___t_me_ConfigsDuke VLESS-US
-    type: vless
-    server: 173.232.182.115
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    network: tcp
   - name: __ Netherlands 23
     type: vmess
     server: 188.114.99.0
@@ -24296,6 +24279,14 @@ proxies:
       path: /linkvws
       headers:
         Host: nelly.homes
+  - name: ntaumte2ljiumtmxojq0mzpvcmlnaw46ywvzlti1
+    type: ssr
+    server: 50.116.2.131
+    port: 443
+    cipher: aes-256-cfb
+    password: 9d6cceaa373bf2c8acb22e60b6a58be6
+    protocol: origin
+    obfs: plain
   - name: DailyV2ray__تلگرام_DailyV2RY_
     type: vmess
     server: docs.digitalocean.com
@@ -24432,12 +24423,12 @@ proxies:
     network: grpc
     grpc-opts:
       grpc-service-name: ""
-  - name: _4173__US__0__VLESS__None__ext_raw_githu
+  - name: _4174__US__0__VLESS__None__ext_raw_githu
     type: vless
     server: 47.251.25.74
     port: 443
     uuid: 18805ff3-b420-45de-af18-93be14024ae8
-    network: raw
+    network: tcp
   - name: __ Liechtenstein _
     type: vless
     server: 45.15.167.13
@@ -24455,6 +24446,12 @@ proxies:
     port: 443
     uuid: 29f178f7-f96f-46ba-8fc0-bbcd690ba788
     network: tcp
+  - name: __ https___t_me_ConfigsDuke VLESS-CH
+    type: vless
+    server: 45.90.59.15
+    port: 443
+    uuid: 3950b45e-740d-4dca-ac95-505ec8534592
+    network: tcp
   - name: _11990__NL__0__VLESS__None__ext_raw_gith
     type: vless
     server: 51.158.206.34
@@ -24467,7 +24464,13 @@ proxies:
     port: 23576
     uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
     network: tcp
-  - name: __ https___t_me_ConfigsDuke VLESS-DE
+  - name: __ https___t_me_ConfigsDuke VLESS-EE
+    type: vless
+    server: 79.182.72.98
+    port: 443
+    uuid: 63752397-93b6-4508-960e-d02af372e220
+    network: tcp
+  - name: __ https___t_me_ConfigsDuke VLESS-DE-2
     type: vless
     server: 151.242.31.79
     port: 52014
@@ -24475,25 +24478,25 @@ proxies:
     network: tcp
   - name: __ https___t_me_ConfigsDuke VLESS-US-3
     type: vless
-    server: 173.232.182.133
+    server: 173.232.182.160
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    network: tcp
+  - name: 4Mohsen-c750dbcb69
+    type: vless
+    server: 87.82.206.7
     port: 52014
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     network: tcp
   - name: __ https___t_me_ConfigsDuke VLESS-US-4
     type: vless
-    server: 173.232.182.160
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    network: tcp
-  - name: _5698__US__0__VLESS__None__ext_raw_githu
-    type: vless
-    server: 173.232.182.43
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    network: tcp
-  - name: __ https___t_me_ConfigsDuke VLESS-US-5
-    type: vless
     server: 92.113.194.16
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    network: tcp
+  - name: _ https___t_me_ConfigsDuke VLESS-XX
+    type: vless
+    server: leviko-be1683.shopingggg.ir
     port: 52014
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     network: tcp
@@ -24503,13 +24506,7 @@ proxies:
     port: 443
     uuid: a87bf8a2-17a4-3054-b51e-876b5f1d0f24
     network: tcp
-  - name: _34242__KR__0__VLESS__None__ext_raw_gith
-    type: vless
-    server: 43.108.48.169
-    port: 40701
-    uuid: cdb7d825-9892-4d6f-80b8-7add83159dac
-    network: tcp
-  - name: __ https___t_me_ConfigsDuke VLESS-US-6
+  - name: __ https___t_me_ConfigsDuke VLESS-US-5
     type: vless
     server: 5.161.16.83
     port: 443
@@ -24862,6 +24859,24 @@ proxies:
     tls: true
     ws-opts:
       path: /
+  - name: __ https___t_me_ConfigsDuke VLESS-IT-2
+    type: vless
+    server: 202.50.253.34
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    network: tcp
+  - name: __ https___t_me_ConfigsDuke VLESS-GB
+    type: vless
+    server: 38.114.120.48
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    network: tcp
+  - name: __ https___t_me_ConfigsDuke VLESS-FR
+    type: vless
+    server: 172.99.189.49
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    network: tcp
   - name: DE __ _ VMESS-WS-TLS - OVH SAS _ 57_129_
     type: vmess
     server: 57.129.24.132
@@ -24885,6 +24900,12 @@ proxies:
     password: mblank1port
     protocol: auth_aes128_md5
     obfs: plain
+  - name: AutoAiVPN166991
+    type: ss
+    server: 18.168.92.27
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: mps3FwmDjLrWaOVg
   - name: AutoAiVPN309132
     type: vless
     server: 199.232.198.133
@@ -24895,12 +24916,12 @@ proxies:
     servername: www.speedrun.com
     ws-opts:
       path: /
-  - name: AutoAiVPN166991
+  - name: AutoAiVPN6719634
     type: ss
-    server: 18.168.92.27
+    server: 47.254.200.156
     port: 443
-    cipher: chacha20-ietf-poly1305
-    password: mps3FwmDjLrWaOVg
+    cipher: aes-256-cfb
+    password: amazonskr05
   - name: INT_
     type: vmess
     server: node-id-1.v2sv.top
@@ -25036,88 +25057,6 @@ proxies:
     port: 443
     cipher: chacha20-ietf-poly1305
     password: V29BpbtkhWZr
-  - name: _5937__AU__0__VLESS__None__Capital_NET__
-    type: vless
-    server: vpncustomize.website
-    port: 443
-    uuid: 25f23db0-ebe5-41d0-b411-5f4df1fd9565
-    network: grpc
-    grpc-opts:
-      grpc-service-name: ""
-  - name: _18645__DE__0__VLESS__None__Capital_NET_
-    type: vless
-    server: 5.75.210.138
-    port: 443
-    uuid: 738c5e99-7faa-4893-81a8-4d6655adde31
-    network: grpc
-    grpc-opts:
-      grpc-service-name: ""
-  - name: _4094__US__0__VLESS__None__Hope_Net__202
-    type: vless
-    server: 104.18.202.232
-    port: 443
-    uuid: 17a7bf97-fef5-4101-a5c5-7c730fabeeee
-    network: ws
-    tls: true
-    servername: bpb-worker-panel-h5f.pages.dev
-    ws-opts:
-      path: /?ed=2560
-  - name: _11673__DE__0__VLESS__None__freeconfigv2
-    type: vless
-    server: 49.13.82.13
-    port: 443
-    uuid: 480d7eef-713d-4cc5-a9f6-f57d1ac98362
-    network: grpc
-    grpc-opts:
-      grpc-service-name: ""
-  - name: _27089__FI__0__VLESS__None__Capital_NET_
-    type: vless
-    server: 135.181.193.202
-    port: 443
-    uuid: Source-ipV2Ray
-    network: grpc
-    grpc-opts:
-      grpc-service-name: ""
-  - name: _26555__DK__0__VLESS__None__freeconfigv2
-    type: vless
-    server: 46.29.235.115
-    port: 443
-    uuid: Amin
-    network: grpc
-    grpc-opts:
-      grpc-service-name: ""
-  - name: _33691__DE__0__VLESS__None__Capital_NET_
-    type: vless
-    server: 167.235.255.17
-    port: 443
-    uuid: ca1ecf58-c125-4543-bfe7-a9135a422f83
-    network: tcp
-  - name: _42788__TR__0__VLESS__None__CUSTOMVPNSER
-    type: vless
-    server: tr-node.vopn.net
-    port: 443
-    uuid: f4695c75-13cc-45d7-b06e-6d86c3165a42
-    network: tcp
-  - name: _7400__DE__0__VLESS__None__freeconfigv2_
-    type: vless
-    server: 167.235.143.177
-    port: 443
-    uuid: 2d108394-56db-4523-a8ae-bd7ba6de10cc
-    network: grpc
-    grpc-opts:
-      grpc-service-name: ""
-  - name: _25376__US__0__VLESS__None__freeconfigv2
-    type: vless
-    server: 162.159.136.232
-    port: 443
-    uuid: 97d26fd0-e2ac-4b1f-a098-f422fc49bd30
-    network: ws
-    tls: true
-    servername: singbox.cypherpunks.asia
-    alpn:
-      - http/1.1
-    ws-opts:
-      path: /cypherpunks
   - name: _22609__US__0__VLESS__None__freeconfigv2
     type: vless
     server: 188.114.97.0
@@ -25128,6 +25067,22 @@ proxies:
     servername: cf-wkrs-pages-vless-aoy.pages.dev
     ws-opts:
       path: /?ed=2048
+  - name: _27084__FI__0__VLESS__None__Capital_NET_
+    type: vless
+    server: 135.181.193.202
+    port: 443
+    uuid: Source-ipV2Ray
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
+  - name: _11675__DE__0__VLESS__None__freeconfigv2
+    type: vless
+    server: 49.13.82.13
+    port: 443
+    uuid: 480d7eef-713d-4cc5-a9f6-f57d1ac98362
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
   - name: _2629__US__0__VLESS__None__freeconfigv2_
     type: vless
     server: 188.114.97.7
@@ -25154,6 +25109,14 @@ proxies:
     port: 443
     uuid: 57472176-b5f6-4cef-803e-66491cc0eb49
     network: tcp
+  - name: _18647__DE__0__VLESS__None__freeconfigv2
+    type: vless
+    server: 5.75.210.138
+    port: 443
+    uuid: 738c5e99-7faa-4893-81a8-4d6655adde37
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
   - name: _27122__FI__0__VLESS__None__Capital_NET_
     type: vless
     server: 65.109.174.196
@@ -25162,6 +25125,12 @@ proxies:
     network: grpc
     grpc-opts:
       grpc-service-name: ""
+  - name: _33689__DE__0__VLESS__None__Capital_NET_
+    type: vless
+    server: 167.235.255.17
+    port: 443
+    uuid: ca1ecf58-c125-4543-bfe7-a9135a422f83
+    network: tcp
   - name: _13930__US__0__VLESS__None__ext_raw_gith
     type: vless
     server: 188.114.97.3
@@ -25186,12 +25155,62 @@ proxies:
     port: 443
     uuid: 72c6050f-fd80-432b-9dd5-2c231ca16c7a
     network: tcp
+  - name: _29618__AU__0__VLESS__None__freeconfigv2
+    type: vless
+    server: vpncustomize.website
+    port: 443
+    uuid: ac3a234c-7583-47f5-b45c-1810d2446941
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
   - name: _17638__DE__0__VLESS__None__freeconfigv2
     type: vless
     server: 91.107.194.126
     port: 443
     uuid: 6be7ac76-a575-4d2d-b4c0-62d21467bf60
     network: tcp
+  - name: _8190__DE__0__VLESS__None__Capital_NET__
+    type: vless
+    server: 185.212.44.191
+    port: 443
+    uuid: 31996bc4-e22f-4cc4-af47-65ca260d11bc
+    network: tcp
+  - name: _23048__US__0__VLESS__None__freeconfigv2
+    type: vless
+    server: 104.16.106.32
+    port: 2083
+    uuid: 8a4fc1ea-4971-4d6a-ab66-b1d56b68f580
+    network: grpc
+    tls: true
+    servername: iran.kosbabaarzhang.fun
+    grpc-opts:
+      grpc-service-name: ""
+  - name: _4950__FI__0__VLESS__None__freeconfigv2_
+    type: vless
+    server: 5.22.209.40
+    port: 443
+    uuid: 1f3ddf87-be66-4b8f-857c-4bd5be5b98d3
+    network: http
+  - name: _44857__US__0__VLESS__None__freeconfigv2
+    type: vless
+    server: 162.159.136.234
+    port: 2087
+    uuid: fd5b3d34-dc29-4cb1-b5f0-a08a8db59a03
+    network: ws
+    tls: true
+    servername: configngnixV2rayng.shhproxy.cfd
+    ws-opts:
+      path: /
+  - name: _4094__US__0__VLESS__None__Hope_Net__202
+    type: vless
+    server: 104.18.202.232
+    port: 443
+    uuid: 17a7bf97-fef5-4101-a5c5-7c730fabeeee
+    network: ws
+    tls: true
+    servername: bpb-worker-panel-h5f.pages.dev
+    ws-opts:
+      path: /?ed=2560
   - name: _7159__NL__0__TROJAN__None__ext_raw_gith
     type: trojan
     server: 81.28.12.12
@@ -25212,6 +25231,40 @@ proxies:
     port: 443
     password: a3fa58b581353bb375d2ddad0f327938
     tls: true
+  - name: _26555__DK__0__VLESS__None__freeconfigv2
+    type: vless
+    server: 46.29.235.115
+    port: 443
+    uuid: Amin
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
+  - name: _42788__TR__0__VLESS__None__CUSTOMVPNSER
+    type: vless
+    server: tr-node.vopn.net
+    port: 443
+    uuid: f4695c75-13cc-45d7-b06e-6d86c3165a42
+    network: tcp
+  - name: _7400__DE__0__VLESS__None__freeconfigv2_
+    type: vless
+    server: 167.235.143.177
+    port: 443
+    uuid: 2d108394-56db-4523-a8ae-bd7ba6de10cc
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
+  - name: _25376__US__0__VLESS__None__freeconfigv2
+    type: vless
+    server: 162.159.136.232
+    port: 443
+    uuid: 97d26fd0-e2ac-4b1f-a098-f422fc49bd30
+    network: ws
+    tls: true
+    servername: singbox.cypherpunks.asia
+    alpn:
+      - http/1.1
+    ws-opts:
+      path: /cypherpunks
   - name: _RELAY-188_114_97_110-0050
     type: vmess
     server: 188.114.97.110
@@ -25287,38 +25340,6 @@ proxies:
       path: /linkvws
       headers:
         Host: mankadmu.com
-  - name: _8190__DE__0__VLESS__None__Capital_NET__
-    type: vless
-    server: 185.212.44.191
-    port: 443
-    uuid: 31996bc4-e22f-4cc4-af47-65ca260d11bc
-    network: tcp
-  - name: _23048__US__0__VLESS__None__freeconfigv2
-    type: vless
-    server: 104.16.106.32
-    port: 2083
-    uuid: 8a4fc1ea-4971-4d6a-ab66-b1d56b68f580
-    network: grpc
-    tls: true
-    servername: iran.kosbabaarzhang.fun
-    grpc-opts:
-      grpc-service-name: ""
-  - name: _4950__FI__0__VLESS__None__freeconfigv2_
-    type: vless
-    server: 5.22.209.40
-    port: 443
-    uuid: 1f3ddf87-be66-4b8f-857c-4bd5be5b98d3
-    network: http
-  - name: _44857__US__0__VLESS__None__freeconfigv2
-    type: vless
-    server: 162.159.136.234
-    port: 2087
-    uuid: fd5b3d34-dc29-4cb1-b5f0-a08a8db59a03
-    network: ws
-    tls: true
-    servername: configngnixV2rayng.shhproxy.cfd
-    ws-opts:
-      path: /
   - name: ywvzlti1ni1ny206cetfvzhkuej5vfzuthrnqde2
     type: ss
     server: 169.197.141.187
@@ -25340,6 +25361,30 @@ proxies:
       path: /b7b1f689-f82e-4ce4-97e7-8a8997370e44-vmess
       headers:
         Host: free-godlikeanyone.koyeb.app
+  - name: 4Jadi-661
+    type: vmess
+    server: us.kapok.buzz
+    port: 443
+    uuid: eb4550a1-bd63-4f9c-b4b6-fdd24b440728
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    ws-opts:
+      path: /SCP-914
+  - name: _RELAY-104_26_4_60-3453
+    type: vmess
+    server: japan.com
+    port: 443
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    tls: true
+    ws-opts:
+      path: /A2DJOPFT
   - name: KingFu景福_YouTuBe请订阅
     type: vmess
     server: 172.247.199.245
@@ -25368,83 +25413,6 @@ proxies:
       path: "/octavi.cfd:443/linkvws"
       headers:
         Host: sub.xn--9kq89d4y0g.top
-  - name: 4Iran-1494
-    type: vmess
-    server: us.kapok.buzz
-    port: 443
-    uuid: eb4550a1-bd63-4f9c-b4b6-fdd24b440728
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    ws-opts:
-      path: /SCP-914
-  - name: _RELAY-104_26_4_60-3453
-    type: vmess
-    server: japan.com
-    port: 443
-    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    ws-opts:
-      path: /A2DJOPFT
-  - name: __-美国-104_16_149_244
-    type: vmess
-    server: 104.16.149.244
-    port: 443
-    uuid: d5a38eaf-b723-45be-b7d2-3c4e45b29400
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    ws-opts:
-      path: /videos
-      headers:
-        Host: hk12.targoocloud.live
-  - name: 这些节点只能备用或者防止失联_虽然质量并不是很好_也请低调使用_ 78
-    type: vmess
-    server: stock.hostmonit.com
-    port: 443
-    uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    tls: true
-    ws-opts:
-      path: /shirker
-      headers:
-        Host: stock.hostmonit.com
-  - name: __-美国-141_193_213_20
-    type: vmess
-    server: 141.193.213.20
-    port: 2053
-    uuid: ce02a636-88ac-4c29-963d-e09961ec3b3d
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    ws-opts:
-      path: /DQsafRJn/
-      headers:
-        Host: v2ray.wefuckgfw.ga
-  - name: __ 香港_1204129
-    type: vmess
-    server: 159.100.206.88
-    port: 443
-    uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
-    aid: 0
-    alterId: 0
-    network: ws
-    cipher: auto
-    ws-opts:
-      path: /ray
-      headers:
-        Host: lg30.cfcdn3.xyz
   - name: 未知_1122034
     type: vmess
     server: 45.72img.xyz
@@ -25459,6 +25427,19 @@ proxies:
       path: /
       headers:
         Host: 45.72img.xyz
+  - name: __ 香港_1122051
+    type: vmess
+    server: 159.100.206.88
+    port: 443
+    uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    ws-opts:
+      path: /ray
+      headers:
+        Host: lg30.cfcdn3.xyz
   - name: 这些节点只能备用或者防止失联_虽然质量并不是很好_也请低调使用_ 42
     type: vmess
     server: 46.72img.xyz
@@ -25473,12 +25454,91 @@ proxies:
       path: /
       headers:
         Host: 46.72img.xyz
+  - name: __-美国-stock_hostmonit_com
+    type: vmess
+    server: stock.hostmonit.com
+    port: 443
+    uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    ws-opts:
+      path: /
+  - name: __-美国-141_193_213_20
+    type: vmess
+    server: 141.193.213.20
+    port: 2053
+    uuid: ce02a636-88ac-4c29-963d-e09961ec3b3d
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    ws-opts:
+      path: /DQsafRJn/
+      headers:
+        Host: v2ray.wefuckgfw.ga
+  - name: __-美国-104_16_149_244
+    type: vmess
+    server: 104.16.149.244
+    port: 443
+    uuid: d5a38eaf-b723-45be-b7d2-3c4e45b29400
+    aid: 0
+    alterId: 0
+    network: ws
+    cipher: auto
+    ws-opts:
+      path: /videos
+      headers:
+        Host: hk12.targoocloud.live
+  - name: _6978__BE__0__VLESS__None__ext_raw_githu
+    type: vless
+    server: leviko-be5155.shopingggg.ir
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    network: tcp
+  - name: _8154__RU__0__VLESS__None__ext_raw_githu
+    type: vless
+    server: 94.141.162.76
+    port: 4443
+    uuid: 8182a5f5-f32c-47de-ac38-010e8681d7cb
+    network: tcp
+  - name: _2477__RU__0__VLESS__None__ext_raw_githu
+    type: vless
+    server: 194.58.71.127
+    port: 3746
+    uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
+    network: tcp
+  - name: _12187__NL__0__VLESS__None__ext_raw_gith
+    type: vless
+    server: 13.141.36.10
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    network: xhttp
+  - name: _6984__BE__0__VLESS__None__ext_raw_githu
+    type: vless
+    server: leviko-be5260.shopingggg.ir
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    network: tcp
+  - name: _6137__UA__0__VLESS__None__ext_raw_githu
+    type: vless
+    server: 188.191.111.27
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    network: tcp
   - name: _14649__LT__0__SS__None__ext_raw_githubu
     type: ss
     server: 85.208.108.18
     port: 443
     cipher: aes-256-gcm
     password: pKEW8JPByTVTLtM
+  - name: _Vip_Security join us - 301
+    type: ss
+    server: 20.166.49.191
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: n4lfLGpalfuK0Uxh
 proxy-groups:
   - name: PROXY
     type: select
@@ -25557,7 +25617,6 @@ proxy-groups:
       - __IT-217_138_197_171-1461
       - __HU-185_128_26_70-1462
       - __BE-37_120_236_252-1463
-      - __KR-104_37_215_83-1467
       - __LU-23_109_136_74-1468
       - __AU-103_224_212_211-1477
       - _RELAY-104_21_16_156-1491
@@ -25661,10 +25720,7 @@ proxy-groups:
       - yxbplm1laxr1yw44oc5jb206mjewntphdxrox2fl
       - yxbplm1laxr1yw44oc5jb206njaymtm6yxv0af9h
       - yxbplm1laxr1yw44oc5jb206mtk2mjm6yxv0af9h
-      - yxbplm1laxr1yw44oc5jb206nzawmtphdxrox2fl
-      - yxbplm1laxr1yw44oc5jb206ndy3mzy6yxv0af9h
       - yxbplm1laxr1yw44oc5jb206nzaxntphdxrox2fl
-      - yxbplm1laxr1yw44oc5jb206ndk5otc6yxv0af9h
       - yxbplm1laxr1yw44oc5jb206mjy3nzq6yxv0af9h
       - yxbplm1laxr1yw44oc5jb206mjk3ota6yxv0af9h
       - yxbplm1laxr1yw44oc5jb206nzawndphdxrox2fl
@@ -25743,6 +25799,36 @@ proxy-groups:
       - www_youneed_win-10
       - www_youneed_win-11
       - www_youneed_win-12
+      - __ United States-8641
+      - __ _v2ray_configs_pool___United States
+      - __ _v2ray_configs_pool___United States-2
+      - __ _v2ray_configs_pool___Canada
+      - __ _v2ray_configs_pool___Canada-2
+      - __ _v2ray_configs_pool___Canada-3
+      - __ github_com_freefq - 美国Fastly全球Anycast
+      - __ 美国 CloudFlare节点
+      - __ 美国 CloudFlare节点-2
+      - __ 美国 CloudFlare节点-3
+      - _ VM-WS-TLS ____ NA-104_16_67_38_2087
+      - _ VM-WS-TLS ____ NA-104_16_60_8_2083
+      - _ VM-WS-TLS ____ NA-104_16_67_38_2096
+      - _ SS-TCP-NA __ US-151_101_66_133_443
+      - _ SS-TCP-NA __ US-151_101_130_133_443
+      - _ SS-TCP-NA ____ NA-104_25_254_4_2087
+      - _ SS-TCP-NA __ FR-62_210_88_22_443
+      - _ SS-TCP-NA __ FI-185_77_217_121_443
+      - _ SS-TCP-NA __ US-151_101_194_133_443
+      - _ SS-TCP-NA __ US-151_101_2_133_443
+      - _ SS-TCP-NA ____ NA-162_159_128_233_8443
+      - _RELAY-188_114_97_210-8138
+      - _RELAY-188_114_99_205-8200
+      - _RELAY-188_114_99_134-8069
+      - _RELAY-188_114_97_6-8002
+      - _RELAY-188_114_96_5-8278
+      - _RELAY-188_114_99_183-8018
+      - _RELAY-104_21_30_246-8166
+      - 美国_1022005
+      - 美国_1022006
       - __249836 _ __Telegram _ t_me_SOSkeyNET
       - _V2rayLs _ Telegram __
       - T_me_Vpn_Mafia __
@@ -25755,16 +25841,17 @@ proxy-groups:
       - لینک کانال نتورلد_networld_vpn
       - تو کانال نتورلد نباشید قطع میشن_networld-5
       - _networld_vpn
+      - _VPsave-2
       - تو کانال نتورلد نباشید قطع میشن_networld-6
       - _fastkanfig
       - _fastkanfig-2
-      - _VPsave-2
       - _VPsave-3
       - نتو_Bلد تو تلگرام جستجو کنیدحتما تو کانا
       - __20_exclavevpn
       - _networld_vpn-2
-      - _fastkanfig-3
       - تو کانال نتورلد نباشید قطع میشن_networld-7
+      - _fastkanfig-3
+      - تو کانال نتورلد نباشید قطع میشن_networld-8
       - _iranvpnet
       - Channel _ _Daily_Configs
       - Channel _ _Daily_Configs-2
@@ -25908,6 +25995,7 @@ proxy-groups:
       - _fastkanfig-56
       - _fastkanfig-57
       - US __ _ _jojo_config _ B267F3
+      - __248256 _ __Telegram _ t_me_SOSkeyNET
       - __245949 _ __Telegram _ t_me_SOSkeyNET
       - _vpnsal-2
       - _vpnsal-3
@@ -26007,7 +26095,7 @@ proxy-groups:
       - _fastkanfig-81
       - _Selinc
       - ICV2RAY_ -3
-      - تو کانال نتورلد نباشید قطع میشن_networld-8
+      - تو کانال نتورلد نباشید قطع میشن_networld-9
       - _19566_ - Telegram _ _configraygan
       - _V2ray_Alpha__ 5
       - _Nexus_Panell چنل تلگرام-3
@@ -26063,42 +26151,13 @@ proxy-groups:
       - ___oneclickvpnkeys__US-7
       - ___oneclickvpnkeys__NL
       - ___oneclickvpnkeys__NL-2
-      - ___FreakConfig__XX__XX
       - ___configV2rayNG__XX__XX__GB__GB__GB__XX
-      - __ United States-8641
-      - __ _v2ray_configs_pool___United States
-      - __ _v2ray_configs_pool___United States-2
-      - __ _v2ray_configs_pool___Canada
-      - __ _v2ray_configs_pool___Canada-2
-      - __ _v2ray_configs_pool___Canada-3
-      - __ github_com_freefq - 美国Fastly全球Anycast
-      - __ 美国 CloudFlare节点
-      - __ 美国 CloudFlare节点-2
-      - __ 美国 CloudFlare节点-3
-      - _ VM-WS-TLS ____ NA-104_16_67_38_2087
-      - _ VM-WS-TLS ____ NA-104_16_60_8_2083
-      - _ VM-WS-TLS ____ NA-104_16_67_38_2096
-      - _ SS-TCP-NA __ US-151_101_66_133_443
-      - _ SS-TCP-NA __ US-151_101_130_133_443
-      - _ SS-TCP-NA ____ NA-104_25_254_4_2087
-      - _ SS-TCP-NA __ FR-62_210_88_22_443
-      - _ SS-TCP-NA __ FI-185_77_217_121_443
-      - _ SS-TCP-NA __ US-151_101_194_133_443
-      - _ SS-TCP-NA __ US-151_101_2_133_443
-      - _ SS-TCP-NA ____ NA-162_159_128_233_8443
-      - _RELAY-188_114_97_210-8138
-      - _RELAY-188_114_99_205-8200
-      - _RELAY-188_114_99_134-8069
-      - _RELAY-188_114_97_6-8002
-      - _RELAY-188_114_96_5-8278
-      - _RELAY-188_114_99_183-8018
-      - _RELAY-104_21_30_246-8166
-      - 美国_1022005
       - 美国3__ripaojiedian
       - 4Nika-5470b949cf
       - 美国2__ripaojiedian
       - 4Mohsen-153facfd82
       - 4Mohsen-671716eb4d
+      - 4FreeIran-3988e9dee8
       - 4Mohsen-618bbae1bd
       - 4Nika-9f1af16195
       - 4Jadi-e436558f72
@@ -26212,13 +26271,13 @@ proxy-groups:
       - 4Jadi-e7e7d47fe4
       - 4Nika-f261d4b9f7
       - 4Nika-244b68dd98
+      - 4FreeIran-31aded0001
       - 4Jadi-add3b193d6
       - 4Nika-ad6a543d55
       - 4Nika-717f231763
       - 4Sarina-25c4451e05
-      - 4Nika-a79468599d
+      - 4Nika-bf4ab25912
       - 4Kian-15fc98d48a
-      - 4FreeIran-3a0f50f0d5
       - 4Nika-267c44b99b
       - 4Sarina-0a27857279
       - 4FreeIran-a5cf8982ec
@@ -26226,32 +26285,21 @@ proxy-groups:
       - 4Nika-462aa5c908
       - 4Nika-6df066819c
       - 4Mohsen-766faa47a5
-      - 4Sarina-61c0673695
       - 4Mohsen-f9a51031af
       - 4Kian-07006f3c5a
-      - 4Nika-60af3c8130
       - 4Nika-3fc8ce6304
       - 4FreeIran-c0a7a696e4
       - 4Kian-bc13454cf8
-      - 4Mohsen-64ddebf7a7
       - 4Nika-63badbe571
       - 4Nika-b3d36be9d6
-      - 4Jadi-775da945cb
-      - 4Sarina-041be1d01b
-      - 4Jadi-74343f639f
-      - 4Jadi-9e67d8edf9
       - 4Sarina-8178154ad0
-      - 4Mohsen-c750dbcb69
       - 4Jadi-70c0857f64
-      - 4Nika-95308b1f95
-      - 4Nika-d0536c6197
       - 4Mohsen-98d436738a
       - 4Kian-45e8a2f0ff
       - 4FreeIran-d7b6c656bc
       - 4Sarina-76f5aaea46
       - 4Sarina-1315bef03a
-      - 4Sarina-f6f3507e05
-      - 4Sarina-2fe8b49e62
+      - 4FreeIran-dcabeeac8d
       - 4Jadi-ec67520b18
       - 4Sarina-983a7c6a5c
       - 4Mohsen-50fe012746
@@ -26260,18 +26308,18 @@ proxy-groups:
       - 4Kian-3ce9133a4e
       - 4Jadi-21c2477131
       - 4Mohsen-ad1a88ab35
-      - 4Sarina-ce9c37ce64
+      - 4Kian-a46236241c
       - 4Jadi-b4e60c01cf
-      - 4Nika-a09493b322
+      - 4Sarina-d3c80b06b2
       - 4Kian-6a35d85e24
-      - 4Jadi-a5fc7cddb8
+      - 4Nika-6ebdb7a157
       - 4Nika-6bf4ea3724
       - 4Nika-9f31bd7b11
       - 4Mohsen-e0b6314b7b
       - 4Sarina-0a894be0b9
-      - 4Mohsen-1e9955c7bd
-      - 4Jadi-285c0b310b
+      - 4Jadi-7e2c08ad08
       - 4Mohsen-41880293ac
+      - 4Nika-20eb17711f
       - 4Kian-f33e040a94
       - 4Jadi-c60b684dc8
       - 4Sarina-6d5b080a28
@@ -26303,10 +26351,10 @@ proxy-groups:
       - 4Kian-683ba260b2
       - 4Kian-6e16d6c0a8
       - 4Kian-12a58b6cbb
-      - 4Kian-ab8a3db467
+      - 4Kian-5f77a1a082
       - 4Kian-8f36e2764a
       - 4Kian-7206023214
-      - 4Nika-f96bd6854c
+      - 4Jadi-7f4201a3b4
       - 4Nika-73087675c4
       - 4Kian-f868b65e98
       - 4Jadi-1189713365
@@ -26317,7 +26365,7 @@ proxy-groups:
       - 4Kian-883b045a13
       - 4Nika-f8ddcd9b0c
       - 4Kian-da556c103d
-      - 4Kian-340ff8a090
+      - 4Nika-1c54a3238d
       - 4FreeIran-475d4a9e6a
       - 4Kian-1126250291
       - 4Sarina-dc5c884646
@@ -26329,11 +26377,11 @@ proxy-groups:
       - 4Mohsen-d70610b32b
       - 4Nika-3dbf6cbb5b
       - 4Sarina-cc4ea3f41a
-      - 4Mohsen-a8a136cfae
+      - 4Kian-f3cc0556a6
       - 4Sarina-9d2fbfc05b
       - 4Kian-aa0a7d0e76
       - 4Jadi-6b27682f98
-      - 4Jadi-fb9576a911
+      - 4Nika-5c61c5ad53
       - 4FreeIran-091dc97064
       - 4FreeIran-3642e7543f
       - 4Jadi-57db1407b6
@@ -26346,22 +26394,22 @@ proxy-groups:
       - 4Sarina-f09eb0fa00
       - 4FreeIran-40dc5296f2
       - 4Nika-7b3a2a1b9c
-      - 4FreeIran-97b29a6ce3
+      - 4Sarina-dcc448066e
       - 4Kian-74308468ba
       - 4Jadi-77a9057936
-      - 4Mohsen-a45dd27bdd
+      - 4Mohsen-26a9ee9d85
       - 4Nika-f1b1d0f56f
-      - 4FreeIran-126aadfc23
+      - 4Jadi-0264c5d386
       - 4Kian-0d43d1fc64
       - 4Mohsen-ad8b82c16f
       - 4Mohsen-bf0ab08d94
       - 4Nika-6fc2e255be
       - 4FreeIran-bb4ff5aa7e
       - 4Kian-4db71820b7
-      - 4Jadi-19ce170dfb
+      - 4FreeIran-a702c062c2
       - 4Sarina-f7a47e08d3
-      - 4Mohsen-69232abd41
-      - 4Sarina-38175a4c48
+      - 4Nika-8a60588776
+      - 4Mohsen-c1df387988
       - 4Mohsen-69081221e3
       - 4Sarina-bbfe4cfa3d
       - 4Sarina-54e3a53cc6
@@ -26369,68 +26417,69 @@ proxy-groups:
       - 4Kian-cf7226f2b2
       - 4Mohsen-7702c91341
       - 4Nika-b997d759f4
-      - 4Jadi-65d6d9659c
+      - 4FreeIran-1e9f3dbcc9
       - 4FreeIran-4d1abad46a
       - 4Jadi-903d4c5520
-      - 4Sarina-6989ba0024
-      - 4Kian-1a760d4e1f
+      - 4Jadi-cf40f62f87
+      - 4Nika-07e789c191
       - 4Sarina-66f8d83666
       - 4Nika-3dd69c6bc1
       - 4Sarina-b8d41fcadf
-      - 4Sarina-e901c3269a
-      - 4Kian-0598681651
-      - 4Sarina-5854b32679
-      - 4Kian-64a722969a
-      - 4Mohsen-66f8ee474b
-      - 4Nika-b8f518c1e0
-      - 4Kian-e335e208ed
-      - 4FreeIran-efb99d6a52
-      - 4Jadi-8df85fdd2d
+      - 4Mohsen-37f49da763
+      - 4Sarina-27db60e0eb
+      - 4Mohsen-85d47e1d46
+      - 4Mohsen-36b8453171
+      - 4Kian-5a61270072
+      - 4Mohsen-3c9e63034b
+      - 4Kian-a3f0f64822
+      - 4Jadi-fa54628da6
+      - 4Kian-26a6b812f8
       - 4Nika-9090c9315f
       - 4Jadi-52e5ab2b39
       - 4Sarina-f914e22cdf
       - 4Jadi-c77c8e0935
       - 4Mohsen-576a3a2717
       - 4FreeIran-990c97bca5
-      - 4Kian-69dd1dfc5a
+      - 4Nika-ec1c5fef3a
       - 4Sarina-cb74c35e02
       - 4Nika-04b11fefdb
-      - 4Kian-e8c51822ee
-      - 4Kian-e35d8642c5
-      - 4Kian-58c1b45059
+      - 4Sarina-90b338f47a
+      - 4Jadi-995508cffe
+      - 4Jadi-7e7459a709
       - 4FreeIran-3cbb626637
-      - 4Kian-0c7d144283
-      - 4Mohsen-842b04879d
+      - 4Mohsen-c1c5c90591
+      - 4Kian-47de21dabc
       - 4Nika-519a312358
-      - 4Sarina-8d483746c4
+      - 4Kian-16d14c0cd2
       - 4Jadi-f420f5015d
       - 4FreeIran-ebe99a98a0
       - 4Kian-31c4427af5
       - 4FreeIran-4427663abe
       - 4Sarina-7b4bdc64ce
-      - 4Nika-3195fd2721
-      - 4Mohsen-acc56b5773
-      - 4Nika-9bfa466364
+      - 4Jadi-620192c765
+      - 4Nika-99d82e5dff
+      - 4Nika-5796e16dbd
       - 4Kian-80acbe302d
-      - 4Mohsen-94bf0aafb1
-      - 4FreeIran-0b46a16439
+      - 4Nika-4f41a23173
+      - 4Nika-0b6bf4770e
       - 4Kian-89fe8c5e8b
-      - 4Kian-4c2ef0aa3b
-      - 4Nika-4a56fe0723
-      - 4FreeIran-434c12faf5
+      - 4Jadi-c663e3d3d7
+      - 4FreeIran-6926cd189f
+      - 4Jadi-5ae9b0832d
       - 4Nika-29d1533799
       - 4Mohsen-2b011ccb55
       - 4Nika-a63f3d2ff5
       - 4Jadi-228a9473f2
-      - 4Mohsen-f7f44fcbc5
-      - 4FreeIran-3cbdb84482
-      - 4Jadi-df8fa86337
+      - 4Mohsen-9d2d37e796
+      - 4Mohsen-b82a385374
+      - 4Nika-fb064bbf5d
+      - 4FreeIran-e5ea3cdaef
       - 4Kian-e4703c6c6d
-      - 4Mohsen-3024582bdb
+      - 4Sarina-af79670e11
       - 4Sarina-9e1e627098
       - 4Kian-12288f4646
       - 4FreeIran-8e789968bc
-      - 4Nika-9b48ef7b12
+      - 4Kian-4cbe8420b0
       - 4Kian-3d73297805
       - 4Mohsen-216840f52b
       - 4Sarina-2df7334cb9
@@ -26447,7 +26496,7 @@ proxy-groups:
       - 4Nika-f99fe52790
       - 4Jadi-74e51443ab
       - 4Sarina-3b919b0060
-      - 4Sarina-fb59fee06e
+      - 4FreeIran-f2329fe687
       - 4Jadi-7562b3a790
       - 4Sarina-28506f20e0
       - 4FreeIran-1daecf70f0
@@ -26479,19 +26528,18 @@ proxy-groups:
       - 4Mohsen-db6e2a9965
       - 4Kian-5fbfcd80d2
       - 4Mohsen-4160db150f
-      - 4Jadi-97c4a5df86
       - 4FreeIran-79ea47ea10
       - 4FreeIran-bc7a4d6c49
       - 4Kian-c4a8bc220c
       - 4Sarina-e11f228a37
-      - 4Jadi-8a1604014b
+      - 4Sarina-ef5b4190e4
       - 4Mohsen-38f8772fcc
       - 4Nika-7180f80d96
-      - 4Jadi-f7a86d133f
+      - 4Sarina-04b70e3292
       - 4Sarina-c2722112f6
-      - 4FreeIran-282ff27ccb
+      - 4Nika-d6878e415e
       - 4Jadi-964bd551af
-      - 4Kian-243acd92ae
+      - 4FreeIran-8815291ec9
       - 4Mohsen-14e8d81738
       - 4FreeIran-a2138b104d
       - 4Jadi-8af37e2d9a
@@ -26523,33 +26571,33 @@ proxy-groups:
       - 4Mohsen-719f2d7526
       - 4Nika-fe0653e1e2
       - 4Sarina-1a5efb8497
-      - 4FreeIran-76842c84dd
+      - 4Nika-87feea6b2a
       - 4Mohsen-8a96d67394
-      - 4Jadi-a4837a7535
+      - 4Jadi-777805711f
       - 4Sarina-d5f70c4c19
       - 4Jadi-c141c10bc1
       - 4Kian-1ed13ec667
       - 4Kian-309bd9b8cc
       - 4Jadi-db17c9e5a1
       - 4Jadi-748c2b0738
-      - 4Kian-7fe56b06c4
-      - 4Nika-7216f53df2
-      - 4Mohsen-02e1fa3567
+      - 4Kian-2e653d48f4
+      - 4Mohsen-3589bc05de
+      - 4Mohsen-30907b5978
       - 4Mohsen-55be14fd6d
       - 4Sarina-9375df34d1
-      - 4Kian-1d667d3c33
+      - 4Mohsen-d00fb365cc
       - 4Sarina-e04768d4cb
       - 4FreeIran-0c0e237431
       - 4Sarina-4ef41f9c32
       - 4Kian-31f895ec88
       - 4Nika-ab28b439e2
-      - 4Kian-1add9ccc74
+      - 4Kian-ac50727059
       - 4Nika-01ca957526
       - 4Kian-5bf6b8f2ec
       - 4Sarina-dcc8909290
       - 4Mohsen-ae495c7dde
       - 4Nika-90eb90e1c6
-      - 4Jadi-9a345a3d3e
+      - 4Mohsen-cf8c8949c3
       - 4Jadi-6f4211c750
       - 4Kian-67b79c24dd
       - 4Sarina-cfc4aeca62
@@ -26560,7 +26608,7 @@ proxy-groups:
       - 4Kian-156feaacbf
       - 4Sarina-44d2f76882
       - 4Jadi-d293531952
-      - 4Sarina-f8eb47ea4d
+      - 4Nika-8a3f3481a8
       - 4Kian-fe828cbce7
       - 4Nika-f00443ef42
       - 4FreeIran-a0a383e6b2
@@ -26569,7 +26617,7 @@ proxy-groups:
       - 4Jadi-0b43342f6f
       - 4Mohsen-24340f0772
       - 4FreeIran-1804698c23
-      - 4Nika-736ffa1776
+      - 4FreeIran-ac59bfdcad
       - 4Kian-1cfe92cedc
       - 4FreeIran-c30cde4235
       - 4Kian-38c4bbdec1
@@ -26583,10 +26631,10 @@ proxy-groups:
       - 4FreeIran-9add27f0ce
       - 4Mohsen-9cf5bd271c
       - 4Jadi-d640b86383
-      - 4FreeIran-b9138c587e
-      - 4Jadi-cecf909765
-      - 4Jadi-b7e60e17e0
-      - 4FreeIran-f63a8426ed
+      - 4Kian-66c9068292
+      - 4FreeIran-f807fd6234
+      - 4Sarina-8536ea9a43
+      - 4Kian-91323a1eea
       - 4FreeIran-6d569a4408
       - 4Sarina-8876ce22e3
       - 4Mohsen-10b45bc32a
@@ -26597,16 +26645,16 @@ proxy-groups:
       - 4Nika-2267fc41e0
       - 4Jadi-454347c336
       - 4FreeIran-c06479b84f
-      - 4FreeIran-e36883b46e
-      - 4Jadi-9d0104814d
+      - 4Jadi-13ae8de95d
+      - 4Nika-9c0ade0361
       - 4Nika-2ddf567992
       - 4Jadi-7e2dd16754
       - 4Sarina-ff0ebbd46c
-      - 4Mohsen-12740285ff
+      - 4Mohsen-d936ac8d8d
       - 4Nika-531ecadf53
       - 4FreeIran-a2951db6dc
       - 4Jadi-48007dd9a4
-      - 4Kian-51564d8a9b
+      - 4Mohsen-b384d1f1c4
       - 4Nika-7b97b0b568
       - 4Jadi-fb85214b57
       - 4Mohsen-b6263a2deb
@@ -26622,65 +26670,65 @@ proxy-groups:
       - 4Mohsen-96520e8314
       - 4Nika-3e2cc8c72e
       - 4Nika-2fd284836b
-      - 4Jadi-955e3ae91f
+      - 4Sarina-2b2a95209c
       - 4Sarina-89f2c7ae43
       - 4Nika-2a00fe5998
       - 4Nika-0f085b0ddc
       - 4Sarina-48e3f534d6
-      - 4Jadi-2db58e85df
-      - 4Kian-3f2c1d0ccf
-      - 4Kian-8525b22262
+      - 4Jadi-d1aa752338
+      - 4Mohsen-84ce6693db
+      - 4Sarina-9204a7bad6
       - 4Kian-4e154fcca2
       - 4Nika-0fbfae77b0
       - 4Sarina-5470c25042
-      - 4Nika-37b171d381
+      - 4Jadi-8506ab2925
       - 4Mohsen-f786877de7
       - 4Mohsen-4b970ea164
       - 4Sarina-115dbc2e16
       - 4Mohsen-a7202c95db
-      - 4Nika-b0f7706952
-      - 4Nika-7ee16e11df
+      - 4FreeIran-88a1fc3650
+      - 4Jadi-d9f48269c2
       - 4Mohsen-a7e23f1dea
       - 4FreeIran-751846928c
       - 4Jadi-f9d32a59d9
       - 4Nika-1ef14ce966
-      - 4Nika-06c3e37df2
+      - 4FreeIran-370dbafa08
       - 4Mohsen-ae38f537e2
       - 4Nika-8279bb9155
       - 4Kian-5596196e58
       - 4Kian-caba86fa25
-      - 4FreeIran-7058d7a4d8
+      - 4Jadi-7bdb4d97e1
       - 4Nika-8a3b6965e0
-      - 4Nika-2af9deebcd
+      - 4Nika-9dede2b3f8
       - 4Mohsen-b850b183de
-      - 4Jadi-381a43976a
+      - 4Jadi-2283f087e0
       - 4FreeIran-ff632a5a02
-      - 4FreeIran-1afeb51c0d
+      - 4FreeIran-73320f9c3f
       - 4Mohsen-8e1cd92fad
-      - 4Kian-0323a640cc
-      - 4Jadi-a86b2ad34d
+      - 4Sarina-d368bdb620
+      - 4Nika-72ea15c732
       - 4Nika-a539cdff3c
-      - 4Mohsen-2d7f53bfeb
-      - 4Mohsen-cdb430a3df
-      - 4Sarina-5d064d84ec
+      - 4Nika-244ab1d70e
+      - 4Sarina-c222f63e0f
+      - 4Kian-5e6b7fa816
       - 4Kian-12f7d34434
       - 4Jadi-9198cdf589
       - 4FreeIran-bdf1fab2f7
       - 4Mohsen-042444fb26
-      - 4FreeIran-4d7517da33
+      - 4Mohsen-735dbe15b8
+      - 4Jadi-701cf0c771
       - 4Kian-3b82822aa9
       - 4Mohsen-f7110a3734
       - 4Mohsen-41072eb5c3
       - 4Mohsen-2fcf38a9bc
-      - 4Jadi-bf38f3414c
+      - 4Mohsen-e4d15f4f2f
       - 4Sarina-a19f80ac93
       - 4Sarina-2792377475
       - 4Nika-19d94925a1
       - 4Nika-a29bf65f82
       - 4Sarina-c38f2d7e1e
       - 4Mohsen-aceb33c9f1
-      - 4FreeIran-1fd928a81a
-      - 4Kian-185858920d
+      - 4Jadi-afe52f4d11
       - 4Jadi-69ce9a5734
       - 4Jadi-e635ee1f2f
       - 4Jadi-e886c29758
@@ -26689,19 +26737,19 @@ proxy-groups:
       - 4Jadi-fdc4a9dbd4
       - 4Jadi-02a952bf8f
       - 4Sarina-53b444fae2
-      - 4Jadi-046e3a174a
-      - 4Jadi-f1fe99f910
-      - 4Jadi-2a64c3713b
+      - 4Mohsen-1ed550bd5d
+      - 4FreeIran-22e5f93a53
+      - 4Nika-382b9d2dc4
       - 4Sarina-6bac2120fc
       - 4Jadi-46deb94b55
       - 4Mohsen-150dc7cf10
       - 4Jadi-1fd6b725d1
       - 4FreeIran-2bc1a76e2b
       - 4Kian-b8d48a5e02
-      - 4Nika-8f6c3d0744
+      - 4FreeIran-88da4c68d2
       - 4FreeIran-146c11ec63
       - 4Sarina-7255ceec07
-      - 4Nika-422fde41dd
+      - 4FreeIran-ed9aedbc46
       - 4Nika-99fc264139
       - 4Jadi-20146ee75a
       - 4FreeIran-8d1a32bc8a
@@ -26724,45 +26772,46 @@ proxy-groups:
       - 4Mohsen-c934b0efe7
       - 4Mohsen-61d98dc3ee
       - 4Kian-8190919c71
-      - 4Sarina-23537f3c5c
+      - 4Mohsen-f9518999df
+      - 4FreeIran-873a4b865d
       - 4Sarina-fbba64f808
       - 4Sarina-4593dcd610
-      - 4Sarina-fa88a12223
+      - 4Mohsen-531dc8bf09
       - 4Nika-5b35672d09
       - 4Jadi-e48064a559
       - 4Sarina-59a4a5b8c9
-      - 4Nika-dccb737b79
+      - 4FreeIran-e1bd630077
       - 4Kian-8fac193637
-      - 4Nika-856362d9be
-      - 4Kian-01fa53f6c9
+      - 4Sarina-6de7d78cac
+      - 4Mohsen-0240fdd33c
       - 4FreeIran-732e60faee
       - 4Sarina-9418899eb5
       - 4Mohsen-943aae937b
-      - 4Mohsen-cf359ab376
+      - 4FreeIran-0e53aeb029
       - 4Mohsen-1042cc8572
       - 4Mohsen-11bed7c376
       - 4Jadi-5418b54dcf
       - 4Kian-ddc88e0ea7
       - 4Mohsen-2044d6f99e
       - 4Nika-39e31bd159
-      - 4FreeIran-9ac6a1cc19
+      - 4Kian-a260ede896
       - 4Mohsen-955d234997
       - 4Kian-9b45a3762e
       - 4Nika-3f49fa658c
       - 4Mohsen-e97413bd9d
-      - 4Mohsen-aebd3adf27
+      - 4Kian-491a4c0612
       - 4Mohsen-e18d8ca545
       - 4Nika-ca37e3f38e
       - 4Jadi-1d2da29d77
       - 4Jadi-ee157f7f5d
       - 4Nika-9ba3117d56
       - 4FreeIran-16e7fc5c49
-      - 4Jadi-f33c35d95f
-      - 4Nika-f4103b33fd
+      - 4FreeIran-b867330aab
+      - 4Kian-06bf09fe87
       - 4Sarina-ee2409eea1
       - 4FreeIran-962ea6ca47
       - 4Jadi-7dd3c1fb6c
-      - 4Kian-157690c005
+      - 4FreeIran-a6bf8e5c47
       - 4FreeIran-5d499b4efd
       - 4Mohsen-a7ed02f1fa
       - 4Nika-6769bf9d50
@@ -26781,16 +26830,17 @@ proxy-groups:
       - 4Sarina-79c7e5aa74
       - 4Nika-4aea6ae5d8
       - 4Jadi-0050750dac
-      - 4Mohsen-5f920badc5
+      - 4Nika-a64d1747d5
       - 4Jadi-14e791e70c
       - 4Kian-26cc29a20b
       - 4FreeIran-6b753e4415
       - 4Nika-83fb0a29fe
       - 4Kian-d7c8fd4a0f
-      - 4Kian-bbb6b78e0a
+      - 4FreeIran-349c13e20b
       - 4Kian-93259066df
       - 4Nika-e11f44d965
       - 4FreeIran-32c60e5ce1
+      - 4Sarina-92abe8ec5c
       - 4Kian-6ce4a9c69f
       - 4Sarina-a9deda50e5
       - 4Sarina-90a926aac5
@@ -26799,11 +26849,11 @@ proxy-groups:
       - 4Jadi-a0e01d85b7
       - 4FreeIran-0907d68e30
       - 4Kian-721c4872de
-      - 4FreeIran-34fe694228
+      - 4Mohsen-361ab8d17d
       - 4Jadi-7a9f216d45
       - 4Mohsen-0322be57a2
       - 4FreeIran-2c0821e042
-      - 4Nika-e9f9602905
+      - 4Mohsen-5bdc9afb8f
       - 4Sarina-27744f7a67
       - 4Nika-e98212aff7
       - 4Mohsen-87f4d9812a
@@ -26812,15 +26862,15 @@ proxy-groups:
       - 4Nika-0e9f27b96b
       - 4Kian-4bd4b07883
       - 4Mohsen-c6de601783
-      - 4Sarina-30adb97cff
+      - 4Sarina-7ea1f054ed
       - 4Sarina-04342058cb
       - 4Nika-6c5ef9d556
-      - 4Mohsen-74d0fca189
-      - 4Mohsen-76dad5cbe6
-      - 4Sarina-f2abeb7aa4
+      - 4Jadi-a6f76bad5a
+      - 4Kian-4be91f88a7
+      - 4Sarina-7a9946f2eb
       - 4FreeIran-c52953b4ea
       - 4Mohsen-18776c81b9
-      - 4FreeIran-ef1e48829a
+      - 4Mohsen-5cd3b9d594
       - 4Kian-28fdfe4852
       - 4FreeIran-2bd33490e9
       - 4Nika-7c8ba66170
@@ -26846,17 +26896,17 @@ proxy-groups:
       - 4Jadi-3034b3dbfd
       - 4Kian-fc3ced824c
       - 4Mohsen-faa2935be4
-      - 4Sarina-247a9c0c18
+      - 4Sarina-b55c580425
       - 4Nika-d81f974126
       - 4Mohsen-00eb768dbc
       - 4Nika-ff15827bc8
       - 4Nika-c58499d1e6
       - 4Mohsen-f61d373592
-      - 4Sarina-9d1dd946af
+      - 4Jadi-e5b1d619b2
       - 4Kian-8377d7ca47
       - 4FreeIran-8960d20447
-      - 4Kian-714167027e
-      - 4Sarina-44af869cfe
+      - 4Jadi-8c46a09ba7
+      - 4Nika-f69d809d6d
       - 4Jadi-b0ccb3230a
       - 4Sarina-8265f668e9
       - 4Jadi-02e2837914
@@ -26864,7 +26914,7 @@ proxy-groups:
       - 4Mohsen-0f2c698d6c
       - 4Nika-f1f728497c
       - 4Nika-5e1b6d5f72
-      - 4Jadi-ef3c3ff17e
+      - 4Mohsen-918f677faf
       - 4Kian-29760a3015
       - 4Jadi-5d8e8bdf81
       - 4FreeIran-6cdfae3ea1
@@ -26872,7 +26922,7 @@ proxy-groups:
       - 4Kian-34ddcb2036
       - 4Mohsen-9e4cccd70a
       - 4Nika-28bdf1d1bf
-      - 4FreeIran-2f0bda6c2a
+      - 4Jadi-8ddee33d15
       - 4Mohsen-ab48f4bb01
       - 4Jadi-4169efb99a
       - 4Sarina-4a0520e03f
@@ -26883,7 +26933,7 @@ proxy-groups:
       - 4Jadi-477fd8157c
       - 4Nika-fa9e1fedd3
       - 4Jadi-ac4e81297d
-      - 4FreeIran-a5a3f650ff
+      - 4FreeIran-980c29e024
       - 4Mohsen-d28ddd8d14
       - 4Jadi-fd7a2aedd9
       - 4Sarina-120ad58e33
@@ -26894,7 +26944,7 @@ proxy-groups:
       - 4Kian-3eaf4126f9
       - 4Jadi-ba8bc10d0e
       - 4Mohsen-f71266bb24
-      - 4FreeIran-b7af5fd2ce
+      - 4Sarina-e309abd255
       - 4Kian-76fd59c69b
       - 4Sarina-b90a88d0c8
       - 4Jadi-d515ae39f5
@@ -26910,9 +26960,9 @@ proxy-groups:
       - 4Nika-202db2550e
       - 4Mohsen-bacd24a968
       - 4Mohsen-ec0ed58b92
-      - 4Nika-4396417f0a
+      - 4Mohsen-caad303b4f
       - 4Nika-3c1375a577
-      - 4Kian-66ceccfe37
+      - 4FreeIran-1cd95a0af7
       - 4FreeIran-eaeb7c3468
       - 4Sarina-92e4c31ecd
       - 4FreeIran-57f0c6ccbd
@@ -26930,17 +26980,17 @@ proxy-groups:
       - 4Kian-4c0f075c81
       - 4Jadi-1058d3c9fa
       - 4Mohsen-8711ae455e
-      - 4Sarina-ae29067e49
+      - 4Mohsen-d474273dee
       - 4FreeIran-b0aba7b674
       - 4Nika-73529dd958
       - 4Mohsen-47672fc984
       - 4Nika-a8e55ed786
       - 4Kian-50e41e982f
-      - 4FreeIran-9cdd56c8c5
+      - 4Jadi-9287df3308
       - 4FreeIran-cc31b61824
-      - 4FreeIran-41a220d485
-      - 4Sarina-4b42f2de4d
-      - 4Mohsen-b0e9ebd561
+      - 4Jadi-c3d6f6a78e
+      - 4Mohsen-c9161147bf
+      - 4Nika-b9b57ff9e5
       - 4Sarina-1c18690408
       - 4Nika-08356db9a2
       - 4Mohsen-f8df525b64
@@ -26950,36 +27000,36 @@ proxy-groups:
       - 4Sarina-f8e5ffdaf5
       - 4Kian-2feef3e813
       - 4FreeIran-907b1faaed
-      - 4Jadi-262939898b
+      - 4Jadi-5a0b9e77ff
       - 4FreeIran-d3c4bcbc01
       - 4Kian-a2e7b6e00a
       - 4Mohsen-fcb4241d8a
-      - 4Kian-af2f45e2e7
-      - 4Sarina-22b78e5a56
-      - 4FreeIran-a59f0b6a83
+      - 4Kian-ecd5b834d1
+      - 4FreeIran-5612eff85f
+      - 4Mohsen-b0c1c3117d
       - 4Sarina-f1389572d2
       - 4Mohsen-548331d71b
-      - 4Nika-68f7b7eb37
+      - 4Kian-bee3896e21
       - 4Nika-7d4596e3c0
-      - 4Jadi-d77c52112b
-      - 4Kian-4b7768de72
+      - 4Mohsen-dd909663fa
+      - 4Kian-d54b9b085e
       - 4Nika-cfd753333d
       - 4Sarina-bfda5ab282
-      - 4FreeIran-b15f72640f
-      - 4Jadi-3d77a4c70d
+      - 4Mohsen-c08ea3d5f2
+      - 4Nika-db5359b109
       - 4Sarina-62cfa8e426
-      - 4Nika-74fd1e31f4
+      - 4Mohsen-a9ff15675d
       - 4Nika-68bce9613f
       - 4Mohsen-70b2d1bb86
-      - 4Mohsen-77b44b3fea
-      - 4Kian-89af02e05c
+      - 4FreeIran-55b8a474ed
+      - 4Nika-18d99d7de8
       - 4Sarina-d318f6644f
-      - 4Mohsen-f308180fad
-      - 4Mohsen-c006f34d1a
-      - 4Kian-90a90a265b
+      - 4FreeIran-4a2fd6a039
+      - 4Kian-33311c8c0f
+      - 4Kian-9bb2bc5649
       - 4Mohsen-0fe69b793c
       - 4Kian-7ca55fd652
-      - 4FreeIran-467b7b5626
+      - 4Mohsen-349ef2f303
       - 4Sarina-f2247a2871
       - 4Nika-adfad45358
       - 4Jadi-8501900dec
@@ -26987,7 +27037,7 @@ proxy-groups:
       - 4Kian-1bb9e8d6c2
       - 4Nika-2592a5eb40
       - 4FreeIran-bcdecc34e4
-      - 4Nika-59f00a9d98
+      - 4FreeIran-fe20a3e29a
       - 4Mohsen-939c2aad54
       - 4Mohsen-59131a454a
       - 4Mohsen-40f903977e
@@ -26997,13 +27047,13 @@ proxy-groups:
       - 4Jadi-0e6df5eb9a
       - 4Mohsen-8aa7ca35e7
       - 4Mohsen-d08c929fb0
-      - 4Sarina-0fd871f095
+      - 4Kian-b288e8fa4b
       - 4FreeIran-daf86c0e4c
-      - 4Kian-74380bf4d9
+      - 4Mohsen-df08815378
       - 4Mohsen-2ccc5e8fd7
       - 4Mohsen-55d7448dfa
       - 4Kian-11dc07486d
-      - 4FreeIran-0dc3ccaabd
+      - 4Sarina-ec980a0042
       - 4Sarina-55929ff81b
       - 4FreeIran-a74d263c15
       - 4Sarina-6fb4550418
@@ -27025,10 +27075,10 @@ proxy-groups:
       - 4Mohsen-e9019af75b
       - 4Jadi-b68accd960
       - 4Jadi-670006cbc5
-      - 4FreeIran-61a3dae037
+      - 4Jadi-5072eda3cc
       - 4Mohsen-684859c1ba
       - 4Nika-ae0bc6f58d
-      - 4Kian-cd6547b687
+      - 4Sarina-cfe91b4edd
       - 4Kian-aa59f14a72
       - 4FreeIran-94fadf7805
       - 4Sarina-5ed8dfe448
@@ -27046,20 +27096,20 @@ proxy-groups:
       - 4FreeIran-80294c105d
       - 4Nika-18d0ccb754
       - 4Sarina-5af96608cc
-      - 4Sarina-64d017880a
+      - 4Nika-00f840afcc
       - 4Kian-57e20084b2
       - 4FreeIran-7cc86d0e04
       - 4Nika-db49daeb38
       - 4FreeIran-724cf17600
       - 4Kian-b18fae807a
       - 4Jadi-d09d285de8
-      - 4Nika-f4c089bbe8
+      - 4FreeIran-e1c59b085d
       - 4Nika-f73fd80f18
       - 4Mohsen-c28d50d3e6
       - 4Sarina-2e4e80b624
       - 4Sarina-dcc52ee2b9
       - 4Sarina-2a310c0a58
-      - 4Kian-816484de7b
+      - 4Kian-d94c3eba66
       - 4Sarina-6d6c7e9a6c
       - 4Mohsen-4b43a79b32
       - 4Nika-46c55d79cb
@@ -27067,20 +27117,20 @@ proxy-groups:
       - 4Mohsen-2365e53f6f
       - 4Mohsen-64df70f5cd
       - 4Sarina-c77a9b0098
-      - 4Sarina-2664305645
+      - 4FreeIran-9f6221f48d
       - 4Mohsen-aefed257ce
       - 4Nika-8769922fd0
       - 4Kian-0d6778b6e5
-      - 4Kian-5c9469dc0f
+      - 4Kian-1dcfe6aed3
       - 4Kian-e8491e3edd
       - 4Kian-7467b164c3
       - 4Kian-38f8a4644f
       - 4Nika-2f72a6018e
       - 4Jadi-6d0a3fc783
-      - 4Kian-fb2d3f6e05
+      - 4Kian-e49127368b
       - 4Kian-5064f298b2
       - 4Kian-0e2659a0d2
-      - 4Kian-d32a176442
+      - 4Mohsen-cb27fa41e7
       - 4Mohsen-98f51f3306
       - 4Mohsen-b3f3573fee
       - 4Sarina-ea74a542cc
@@ -27088,122 +27138,122 @@ proxy-groups:
       - 4Jadi-17bf5a598b
       - 4FreeIran-cc7e9c5aae
       - 4Mohsen-85333631a4
-      - 4FreeIran-5a90fa98bc
+      - 4Jadi-0654e0a952
       - 4Sarina-6ee2386c22
       - 4Nika-58b2cc9b22
-      - 4Nika-b6fe9a1182
-      - 4Sarina-85425bde71
-      - 4Nika-ea8fd9c1c5
+      - 4Nika-f8bf01058d
+      - 4FreeIran-669bdac272
+      - 4Kian-e3fcbe049b
       - 4Jadi-fe3bfe5dc1
-      - 4Kian-0538aad607
-      - 4Nika-f46960e7ba
-      - 4Mohsen-3b09dec986
-      - 4Sarina-682fd61e66
-      - 4Jadi-217cf7bb09
-      - 4Nika-a8b099ef0a
+      - 4Mohsen-12fc62dba3
+      - 4FreeIran-12553662a8
+      - 4Nika-7b0d1dc15e
+      - 4Nika-62ddcdada7
+      - 4FreeIran-11f9882a64
+      - 4Kian-fb3e06b483
       - 4Kian-2b5a31a473
-      - 4Jadi-e33aa9e3e3
-      - 4Jadi-db3e544f4d
-      - 4Nika-4bb9bc0908
+      - 4Mohsen-8b57b22181
+      - 4Nika-64379a4f9c
+      - 4FreeIran-403cba689e
       - 4Sarina-eb8d4a1a17
-      - 4FreeIran-c554f8e621
+      - 4Jadi-4a4c5f1f81
       - 4Nika-b2c121cbd3
-      - 4Sarina-53bd769899
-      - 4Kian-13cad27a7b
-      - 4Mohsen-536fb85f40
-      - 4Nika-0a7c56695e
+      - 4Sarina-fa52066663
+      - 4Jadi-03f64713fd
+      - 4Jadi-7fb9a64dc9
+      - 4Kian-a976d56862
       - 4FreeIran-d520ee244d
-      - 4Mohsen-91d2671538
-      - 4FreeIran-c31649d68f
-      - 4FreeIran-b734cc2644
-      - 4FreeIran-f3dc0d4c4b
-      - 4Nika-3ca6ec2b53
-      - 4Nika-d833ec3576
-      - 4Nika-daad74675c
-      - 4Sarina-2b0b69080c
-      - 4Nika-137140b10e
+      - 4FreeIran-d01b5e6a45
+      - 4Mohsen-2c3b2b5141
+      - 4Jadi-1314cf69e0
+      - 4Jadi-5365aaf959
+      - 4FreeIran-53fe66f8a0
+      - 4Nika-e5ec53adc8
+      - 4Kian-c2cdd0a26c
+      - 4Mohsen-17c7190d0d
+      - 4Jadi-9df79163a2
       - 4Kian-894485681e
       - 4Jadi-3c8a1debe9
-      - 4Nika-c976bab7f0
-      - 4FreeIran-025d60d6bc
+      - 4Kian-e2ff2cdc9e
+      - 4Mohsen-44cf5211ea
       - 4Nika-04e43e25c6
-      - 4Kian-69fb90b6a9
+      - 4Jadi-577721915a
       - 4Jadi-f99e302532
       - 4Sarina-28898714e2
       - 4Sarina-b854dd8cdf
-      - 4Jadi-4d1852699c
-      - 4FreeIran-cdfeb400d1
-      - 4FreeIran-2e8e9fdce9
+      - 4Mohsen-83d277f19e
+      - 4Nika-14b6b4f3e7
+      - 4Mohsen-8551a333a8
       - 4FreeIran-e7a7eaf4ce
-      - 4Jadi-a5090c5194
-      - 4Sarina-47704a36d4
+      - 4FreeIran-aea8d158a7
+      - 4Kian-2b14129ae0
       - 4Kian-85746eb06b
-      - 4Mohsen-978faf6767
+      - 4Jadi-fa4c9793f7
       - 4Sarina-40abea9440
       - 4Mohsen-a3f464a78c
-      - 4Nika-45c953c5bf
-      - 4Kian-b12c531ed2
-      - 4FreeIran-3bfd7ef0da
+      - 4FreeIran-4fcc05c09d
+      - 4FreeIran-f4c973a6c9
+      - 4Mohsen-1047557336
       - 4FreeIran-5c529be863
-      - 4Sarina-3ea5bbd4a8
-      - 4Kian-fd8e517afc
-      - 4Jadi-50bff8993d
-      - 4Sarina-c62b7a8c1c
-      - 4Kian-e55e26d882
+      - 4Kian-c70c5a6cce
+      - 4FreeIran-c3067aac97
+      - 4Jadi-a24b0e01ee
+      - 4Mohsen-531f2b91c6
+      - 4Sarina-f3cccf9825
       - 4Jadi-8e575c51c3
-      - 4FreeIran-520e1bc0d6
+      - 4FreeIran-2161300808
       - 4Sarina-0a52599af0
       - 4Nika-f8dd25ddb8
-      - 4Sarina-2d2cf07e86
+      - 4Nika-dc3af0d7f7
       - 4Kian-2de96e84b4
       - 4Sarina-3477684eb9
       - 4Sarina-737c92ee22
       - 4Jadi-9b367a35c5
       - 4Nika-9fa17ab1a0
       - 4Jadi-1299132358
-      - 4Jadi-1fe045a5ef
-      - 4FreeIran-de21d9202a
-      - 4FreeIran-e3c5c0da94
+      - 4FreeIran-0cf48b04fa
+      - 4Sarina-ee3b947043
+      - 4Jadi-a8a8d44fa7
       - 4Kian-c75cfb08f1
-      - 4Nika-948a5673c4
+      - 4Jadi-00ee221967
       - 4Nika-a0f70581e5
       - 4Kian-c7c0790242
-      - 4Kian-37273afe90
-      - 4Mohsen-cb9e5b9370
+      - 4FreeIran-5fced6e25d
+      - 4FreeIran-8d109b90c3
       - 4FreeIran-e4ba904e0e
       - 4Kian-3721fc5422
-      - 4Sarina-a125f71c42
+      - 4Sarina-b16a02bc32
       - 4Nika-fcd630031d
       - 4Jadi-65ec713932
-      - 4FreeIran-f89c3e7a40
+      - 4Jadi-b4337fddbf
       - 4Mohsen-a490f12f5f
       - 4Nika-459f8cf5c7
       - 4Mohsen-051500bd86
-      - 4Jadi-f6ba2b0510
+      - 4FreeIran-d0532c5866
       - 4Jadi-1fd40381fd
       - 4FreeIran-9b4443b8a6
       - 4Kian-2f4d2b5cd1
-      - 4Mohsen-7a89d32d26
+      - 4FreeIran-d8ddfd245f
       - 4Sarina-39a19a3e0c
       - 4Nika-ea21dccfec
-      - 4Kian-4c92635ef8
-      - 4FreeIran-6f3a4b5c7a
+      - 4Nika-2ce0f6ab61
+      - 4Kian-be824efedf
       - 4Mohsen-06ca22519e
-      - 4Jadi-2c75d7a149
+      - 4Kian-ea8c9a64fd
       - 4FreeIran-e34f9e4669
       - 4Jadi-5f9445bdec
       - 4Sarina-1af14622ae
       - 4FreeIran-0c0361929f
       - 4Kian-b7dd79402f
-      - 4Nika-76105033a3
+      - 4Sarina-68acaefe13
       - 4Jadi-9d26ee478f
+      - 4FreeIran-41da9fc8de
       - 4FreeIran-cefe662c82
       - 4Jadi-6e6bd8351e
       - 4Jadi-727fe60947
       - 4Nika-2f886dff88
-      - 4Nika-6201876757
       - 4Sarina-89b5c824b6
-      - 4Mohsen-2b27be69e7
+      - 4Mohsen-942ff5996c
       - 4Mohsen-ad6cf7a110
       - 4Sarina-53fb28906b
       - 4Sarina-60d8aec2a6
@@ -27213,16 +27263,16 @@ proxy-groups:
       - 4Nika-7176dce710
       - 4Kian-ce5f5fa671
       - 4Jadi-94440e9db8
-      - 4FreeIran-27366b88a9
-      - 4Kian-9055cdd42b
+      - 4Mohsen-26cf5ac91d
+      - 4FreeIran-d0b1137cf0
       - 4Mohsen-1348916936
       - 4Mohsen-a75905232f
       - 4FreeIran-746bb85812
       - 4FreeIran-219d322a84
       - 4FreeIran-b651122ef9
-      - 4Nika-0efdadbf3f
-      - 4FreeIran-0af0290c86
-      - 4Kian-2a78a1ec5f
+      - 4Jadi-9f8e868710
+      - 4Mohsen-923ee49d49
+      - 4FreeIran-63e205b416
       - 4FreeIran-df7aeb20eb
       - 4Mohsen-afbbf9570b
       - 4Sarina-23d89bd063
@@ -27238,7 +27288,7 @@ proxy-groups:
       - 4Jadi-a7e099b980
       - 4Mohsen-8243613b4e
       - 4Kian-a7f1ae6414
-      - 4FreeIran-79b17dfc15
+      - 4Nika-c531a3c9d1
       - 4Jadi-3637420be3
       - 4FreeIran-8d901d28dd
       - 4Jadi-affb1e8d26
@@ -27287,30 +27337,30 @@ proxy-groups:
       - 4Sarina-9c0d3fe241
       - 4Mohsen-495eb7ed6f
       - 4Kian-aefa65c43a
-      - 4Nika-4e1f4d793e
+      - 4Sarina-8a247dbaa9
       - 4Nika-2ae2e523f6
       - 4FreeIran-4f458516f0
       - 4Nika-c190c24fac
       - 4Sarina-4bf7ca2444
       - 4Jadi-de9183f373
       - 4Kian-1583b2648d
-      - 4Nika-9526d8934b
+      - 4Nika-140fc88d82
       - 4Jadi-3ca055f16d
       - 4Nika-aba34a2591
       - 4Sarina-deb52b427c
       - 4Nika-b749a8f318
       - 4FreeIran-a5c95f82ce
       - 4FreeIran-62359a2e4b
-      - 4FreeIran-1fa9011816
+      - 4Mohsen-ba8fab3f50
       - 4FreeIran-ab0fb7c685
       - 4FreeIran-e16ddda809
       - 4Jadi-3dad931b17
       - 4FreeIran-f9cd93b603
-      - 4FreeIran-4087dc2e4f
+      - 4Nika-931f8f37fe
       - 4Sarina-89e27b8c35
       - 4Nika-d3aedddf36
       - 4Sarina-938874627e
-      - 4Jadi-b105fd9f38
+      - 4FreeIran-388663743c
       - 4Mohsen-7287753b11
       - 4Sarina-bea104405b
       - 4FreeIran-a10494bc07
@@ -27330,7 +27380,6 @@ proxy-groups:
       - 4FreeIran-e1a306b60e
       - 4Sarina-49dc1068c7
       - 4FreeIran-c3131c6a90
-      - 4Jadi-b27a5a4b10
       - 4Sarina-a2a339e2e1
       - 4Kian-3e34ebea54
       - 4Nika-1bed22634c
@@ -27349,7 +27398,7 @@ proxy-groups:
       - 4FreeIran-7fc9bea032
       - 4Nika-755af907a4
       - 4FreeIran-6f444c6609
-      - 4Kian-4c33d1a656
+      - 4Jadi-7a38ce2717
       - 4Sarina-2ba4414ef3
       - 4Jadi-10d7a0bfaa
       - 4Sarina-6e7976282d
@@ -27411,13 +27460,11 @@ proxy-groups:
       - 4Nika-d4e36e4929
       - 4Jadi-e815fd191c
       - 4FreeIran-61ac15766f
-      - 4Mohsen-8f8797ef15
+      - 4FreeIran-1775d20aab
       - 4Sarina-cbbe957e7c
-      - 4FreeIran-a25a1f5023
+      - 4Kian-ea8f3e2a9c
       - 4Nika-bd09094968
       - 4Jadi-20d5cbfb51
-      - 4Sarina-c69c92d83a
-      - 4Mohsen-f21a3a0940
       - 4FreeIran-0b1c472865
       - 4Jadi-901dcf97f2
       - 4Sarina-9488772864
@@ -27438,7 +27485,7 @@ proxy-groups:
       - 4Jadi-428acd112c
       - 4FreeIran-32fa29caa1
       - 4Jadi-febf3edb7a
-      - 4Jadi-713134b32d
+      - 4Kian-1a5c08e8c5
       - 4Sarina-06155b0a0d
       - 4Mohsen-3afa7a912e
       - 4FreeIran-f120ea06f1
@@ -27446,6 +27493,7 @@ proxy-groups:
       - 4Mohsen-cc8fecf1f0
       - 4FreeIran-c7d559a825
       - 4FreeIran-9ca83990aa
+      - 4Nika-9dff8d2dd2
       - 4Sarina-27fd27d047
       - 4Nika-8029a3659d
       - 4Mohsen-026ea1cbf5
@@ -27484,6 +27532,7 @@ proxy-groups:
       - 4Nika-7d1a7677d8
       - 4FreeIran-2528476888
       - 4Nika-9a6afca13c
+      - 4FreeIran-4cf6526a6a
       - 4Jadi-62941ac1f1
       - 4Sarina-b989600a39
       - 4Sarina-c45a0a6c22
@@ -27498,36 +27547,42 @@ proxy-groups:
       - 4Nika-635f916d98
       - 4Sarina-d9026c7402
       - 4Mohsen-47834f81ba
-      - hysteria2-2103550757
-      - __ 966
-      - Beshkan
-      - _7274__FR__0__TROJAN__None__ext_raw_gith
       - __ 美国-B46B5253
+      - hysteria2-2193994421
+      - hysteria2-2209555992
+      - hysteria2-2103550757
       - hysteria2-1853502744
-      - 5_129_235_85
-      - __ 1502
-      - 1360
-      - __ _ Германия trojan _ Youtube _
+      - 𔒰_ ＳＥＧＡＲＯ
+      - 𔒰_ ＳＥＧＡＲＯ-2
+      - 台湾1__ripaojiedian
       - 日本5__ripaojiedian
       - 日本1__ripaojiedian
+      - _5686__US__0__VLESS__None__ext_raw_githu
+      - _5698__US__0__VLESS__None__ext_raw_githu
       - 日本4__ripaojiedian
-      - __ 德国 2179
-      - __ 德国 2220
-      - __ t_me_rghoddoosi رسول قدوسی - 13
+      - v2go _ __ DE _ VLESS _ 892
       - __FR_44_513KB_s_B007-260618 _2eb53f88dfa
+      - __FR_34_517KB_s_B007-260618 _36d6c16d33f
+      - __ AetrisVPN
+      - __ AetrisVPN-2
       - __GB_51_518KB_s_B007-260618 _9a551c22385
       - __GB_97_526KB_s_M003-260806 _0867a1b7d5c
-      - __ Нидерланды _ _KP_
-      - __ t_me_rghoddoosi رسول قدوسی - 13-2
-      - __ t_me_rghoddoosi رسول قدوسی - 13-3
-      - __ t_me_rghoddoosi رسول قدوسی - 13-4
       - __US_1453_1_1MB_s_M003-260806 _b571517b1
       - __ 法国 _ VMESS _ 042
       - 4Sarina-97b0e9c6ff
-      - vmess-2213536757
-      - vmess-2215691889
-      - vmess-2215691916
-      - vmess-2215691922
+      - vmess-2176777823
+      - vmess-2177887511
+      - vmess-2178648927
+      - vmess-2178649126
+      - vmess-2178649299
+      - vmess-2178649235
+      - vmess-2181958699
+      - __ https___t_me_ConfigsDuke VLESS-DE
+      - Beshkan
+      - _7274__FR__0__TROJAN__None__ext_raw_gith
+      - 398_未知国家-4_60MB
+      - mfuu-__ 美国 CloudFlare节点-worker-mtn
+      - 203_荷兰-3_85MB
       - __ Relay___US-__US_1244
       - __ Relay___US-__US_1241
       - __ Relay___US-__US_1243
@@ -27538,16 +27593,12 @@ proxy-groups:
       - __ Relay___US-__CA_1265
       - __ Relay___US-__RO_1254
       - __ Relay___US-__VN_1252
-      - 413_未知国家-4_60MB
-      - mfuu-__ 美国 CloudFlare节点-worker-mtn
-      - 203_荷兰-3_85MB
       - " By EbraSha"
-      - _ https___t_me_ConfigsDuke VLESS-XX
       - _19913__US__0__VLESS__None__ext_raw_gith
       - " By EbraSha-2"
       - " By EbraSha-3"
       - _3491__US__0__VLESS__None__ext_raw_githu
-      - _31934__US__0__VLESS__None__ext_raw_gith
+      - _7146__US__0__TROJAN__None__ext_raw_gith
       - " By EbraSha-4"
       - " By EbraSha-5"
       - " By EbraSha-6"
@@ -27605,11 +27656,13 @@ proxy-groups:
       - _9290__US__0__TROJAN__None__ext_raw_gith
       - _41951__US__0__VLESS__None__ext_raw_gith
       - _16962__US__0__SS__None__ext_raw_githubu
+      - __-巴西圣保罗-188_114_96_3
+      - __ https___t_me_ConfigsDuke VLESS-US
+      - " By EbraSha-26"
       - _9198__US__0__TROJAN__None__ext_raw_gith
       - ___oneclickvpnkeys__US-8
       - 4Kian-a7d782e62f
       - _31601__US__0__VLESS__None__ext_raw_gith
-      - " By EbraSha-26"
       - _7660__US__0__TROJAN__None__ext_raw_gith
       - _1686__US__0__VLESS__None__ext_raw_githu
       - _9607__US__0__VLESS__None__ext_raw_githu
@@ -27621,8 +27674,6 @@ proxy-groups:
       - _22841__US__0__VLESS__None__ext_raw_gith
       - _8812__US__0__TROJAN__None__ext_raw_gith
       - _9981__US__0__TROJAN__None__ext_raw_gith
-      - __-巴西圣保罗-188_114_96_3
-      - __ https___t_me_ConfigsDuke VLESS-US
       - __ Netherlands 23
       - 加拿大_多伦多
       - _23672__US__0__VLESS__None__ext_raw_gith
@@ -27636,6 +27687,7 @@ proxy-groups:
       - __ United States 278
       - _Hope_Net-join-us-on-Telegram-2
       - __ United States
+      - ntaumte2ljiumtmxojq0mzpvcmlnaw46ywvzlti1
       - DailyV2ray__تلگرام_DailyV2RY_
       - AutoAiVPN166994
       - " By EbraSha-27"
@@ -27650,19 +27702,20 @@ proxy-groups:
       - _34_oneclickvpnkeys
       - __ https___t_me_ConfigsDuke VLESS-US-2
       - __ DE by _oneclickvpnkeys
-      - _4173__US__0__VLESS__None__ext_raw_githu
+      - _4174__US__0__VLESS__None__ext_raw_githu
       - __ Liechtenstein _
       - __ https___t_me_ConfigsDuke VLESS-IT
+      - __ https___t_me_ConfigsDuke VLESS-CH
       - _11990__NL__0__VLESS__None__ext_raw_gith
       - _12178__FR__0__VLESS__None__ext_raw_gith
-      - __ https___t_me_ConfigsDuke VLESS-DE
+      - __ https___t_me_ConfigsDuke VLESS-EE
+      - __ https___t_me_ConfigsDuke VLESS-DE-2
       - __ https___t_me_ConfigsDuke VLESS-US-3
+      - 4Mohsen-c750dbcb69
       - __ https___t_me_ConfigsDuke VLESS-US-4
-      - _5698__US__0__VLESS__None__ext_raw_githu
-      - __ https___t_me_ConfigsDuke VLESS-US-5
+      - _ https___t_me_ConfigsDuke VLESS-XX
       - __ New York
-      - _34242__KR__0__VLESS__None__ext_raw_gith
-      - __ https___t_me_ConfigsDuke VLESS-US-6
+      - __ https___t_me_ConfigsDuke VLESS-US-5
       - __ G
       - US __ _ _Raydikalx _ 52D018
       - US __ _ _Raydikalx _ 41EE02
@@ -27690,10 +27743,14 @@ proxy-groups:
       - __ US _ 8_6_112_0
       - __ US _ 8_6_112_0-2
       - __ US _ 23_224_173_99
+      - __ https___t_me_ConfigsDuke VLESS-IT-2
+      - __ https___t_me_ConfigsDuke VLESS-GB
+      - __ https___t_me_ConfigsDuke VLESS-FR
       - DE __ _ VMESS-WS-TLS - OVH SAS _ 57_129_
       - y21haxnhbgxpbi5kzwj1z3nwywnllndvcms6ntyy
-      - AutoAiVPN309132
       - AutoAiVPN166991
+      - AutoAiVPN309132
+      - AutoAiVPN6719634
       - INT_
       - Join_Telegram__Farah_VPN-2
       - Join_Telegram__Farah_VPN-3
@@ -27707,48 +27764,55 @@ proxy-groups:
       - _26657__GB__0__VLESS__None__Capital_NET_
       - _9603__IE__0__SS__None__V2range__2026-06
       - _8925__FI__0__SS__None__ext_raw_githubus
-      - _5937__AU__0__VLESS__None__Capital_NET__
-      - _18645__DE__0__VLESS__None__Capital_NET_
-      - _4094__US__0__VLESS__None__Hope_Net__202
-      - _11673__DE__0__VLESS__None__freeconfigv2
-      - _27089__FI__0__VLESS__None__Capital_NET_
-      - _26555__DK__0__VLESS__None__freeconfigv2
-      - _33691__DE__0__VLESS__None__Capital_NET_
-      - _42788__TR__0__VLESS__None__CUSTOMVPNSER
-      - _7400__DE__0__VLESS__None__freeconfigv2_
-      - _25376__US__0__VLESS__None__freeconfigv2
       - _22609__US__0__VLESS__None__freeconfigv2
+      - _27084__FI__0__VLESS__None__Capital_NET_
+      - _11675__DE__0__VLESS__None__freeconfigv2
       - _2629__US__0__VLESS__None__freeconfigv2_
       - _27111__DE__0__VLESS__None__Capital_NET_
       - _14882__DE__0__VLESS__None__freeconfigv2
+      - _18647__DE__0__VLESS__None__freeconfigv2
       - _27122__FI__0__VLESS__None__Capital_NET_
+      - _33689__DE__0__VLESS__None__Capital_NET_
       - _13930__US__0__VLESS__None__ext_raw_gith
       - _42605__FI__0__VLESS__None__Capital_NET_
       - _18566__DK__0__VLESS__None__Capital_NET_
+      - _29618__AU__0__VLESS__None__freeconfigv2
       - _17638__DE__0__VLESS__None__freeconfigv2
+      - _8190__DE__0__VLESS__None__Capital_NET__
+      - _23048__US__0__VLESS__None__freeconfigv2
+      - _4950__FI__0__VLESS__None__freeconfigv2_
+      - _44857__US__0__VLESS__None__freeconfigv2
+      - _4094__US__0__VLESS__None__Hope_Net__202
       - _7159__NL__0__TROJAN__None__ext_raw_gith
       - _7031__US__0__TROJAN__None__ext_raw_gith
+      - _26555__DK__0__VLESS__None__freeconfigv2
+      - _42788__TR__0__VLESS__None__CUSTOMVPNSER
+      - _7400__DE__0__VLESS__None__freeconfigv2_
+      - _25376__US__0__VLESS__None__freeconfigv2
       - _RELAY-188_114_97_110-0050
       - 长期更新节点_mftizi
       - Telegram_ _Red2Ray اگه قطع شدی بیا اینجا
       - ___کانال_سرور_رایگان__FarahVPN
       - 0_--38
-      - _8190__DE__0__VLESS__None__Capital_NET__
-      - _23048__US__0__VLESS__None__freeconfigv2
-      - _4950__FI__0__VLESS__None__freeconfigv2_
-      - _44857__US__0__VLESS__None__freeconfigv2
       - ywvzlti1ni1ny206cetfvzhkuej5vfzuthrnqde2
       - _RELAY-104_20_31_27-2001
+      - 4Jadi-661
+      - _RELAY-104_26_4_60-3453
       - KingFu景福_YouTuBe请订阅
       - 未知_110811010
-      - 4Iran-1494
-      - _RELAY-104_26_4_60-3453
-      - __-美国-104_16_149_244
-      - 这些节点只能备用或者防止失联_虽然质量并不是很好_也请低调使用_ 78
-      - __-美国-141_193_213_20
-      - __ 香港_1204129
       - 未知_1122034
+      - __ 香港_1122051
       - 这些节点只能备用或者防止失联_虽然质量并不是很好_也请低调使用_ 42
+      - __-美国-stock_hostmonit_com
+      - __-美国-141_193_213_20
+      - __-美国-104_16_149_244
+      - _6978__BE__0__VLESS__None__ext_raw_githu
+      - _8154__RU__0__VLESS__None__ext_raw_githu
+      - _2477__RU__0__VLESS__None__ext_raw_githu
+      - _12187__NL__0__VLESS__None__ext_raw_gith
+      - _6984__BE__0__VLESS__None__ext_raw_githu
+      - _6137__UA__0__VLESS__None__ext_raw_githu
       - _14649__LT__0__SS__None__ext_raw_githubu
+      - _Vip_Security join us - 301
 rules:
   - MATCH,PROXY
